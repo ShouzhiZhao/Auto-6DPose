@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="968" viewBox="0 0 1120 968" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">BOP results for unseen objects</title>
+<desc id="desc">Five comparisons ranked by detection AP. Auto-6DPose rows are highlighted by configuration. Full results appear in the accompanying tables.</desc>
+<rect x="0" y="0" width="1120" height="968" rx="20" fill="#EFF4F8"/>
+<text x="24" y="43" font-size="27" fill="#152D46" font-weight="700" text-anchor="start">BOP-Classic-Core</text>
+<text x="1094" y="41" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">Detection AP  /  Localization AR     ·     %</text>
+<rect x="20" y="62" width="535" height="266" rx="12" fill="#FFFFFF"/>
+<rect x="37" y="79" width="4" height="20" rx="2" fill="#377ADF"/>
+<text x="52" y="96" font-size="21" fill="#152D46" font-weight="700" text-anchor="start">Default  ·  RGB</text>
+<text x="52" y="125" font-size="16" fill="#546B80" font-weight="700" text-anchor="middle">#</text>
+<text x="82" y="125" font-size="16" fill="#546B80" font-weight="700" text-anchor="start">Method</text>
+<text x="469" y="125" font-size="16" fill="#546B80" font-weight="700" text-anchor="end">AP ↑</text>
+<text x="535" y="125" font-size="16" fill="#546B80" font-weight="700" text-anchor="end">AR ↑</text>
+<rect x="34" y="134" width="507" height="1" rx="0" fill="#D8E3EC"/>
+<rect x="29" y="140" width="517" height="34" rx="6" fill="#E6F0FF"/>
+<text x="52" y="163" font-size="18" fill="#174FA3" font-weight="700" text-anchor="middle">1</text>
+<text x="82" y="163" font-size="18" fill="#174FA3" font-weight="700" text-anchor="start">Auto-6DPose · Multi-view</text>
+<rect x="337" y="154" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="337" y="154" width="54.87" height="7" rx="3.5" fill="#377ADF"/>
+<text x="469" y="163" font-size="18" fill="#174FA3" font-weight="700" text-anchor="end">72.2</text>
+<text x="535" y="163" font-size="18" fill="#174FA3" font-weight="700" text-anchor="end">72.4</text>
+<rect x="29" y="176" width="517" height="34" rx="6" fill="#F7F9FC"/>
+<text x="52" y="199" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">1</text>
+<text x="82" y="199" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">Metric6D · Single-view</text>
+<rect x="337" y="190" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="337" y="190" width="54.87" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="469" y="199" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">72.2</text>
+<text x="535" y="199" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">72.2</text>
+<text x="52" y="235" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">3</text>
+<text x="82" y="235" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">3PTv2</text>
+<rect x="337" y="226" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="337" y="226" width="53.35" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="469" y="235" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">70.2</text>
+<text x="535" y="235" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">—</text>
+<rect x="29" y="248" width="517" height="34" rx="6" fill="#F7F9FC"/>
+<text x="52" y="271" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">4</text>
+<text x="82" y="271" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">3PT-Pose</text>
+<rect x="337" y="262" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="337" y="262" width="52.36" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="469" y="271" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">68.9</text>
+<text x="535" y="271" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">—</text>
+<text x="52" y="307" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">5</text>
+<text x="82" y="307" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">Co-op · F3DT2D, 5 Hypo</text>
+<rect x="337" y="298" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="337" y="298" width="46.06" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="469" y="307" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">60.6</text>
+<text x="535" y="307" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">68.2</text>
+<rect x="565" y="62" width="535" height="266" rx="12" fill="#FFFFFF"/>
+<rect x="582" y="79" width="4" height="20" rx="2" fill="#377ADF"/>
+<text x="597" y="96" font-size="21" fill="#152D46" font-weight="700" text-anchor="start">Default  ·  RGB-D</text>
+<text x="597" y="125" font-size="16" fill="#546B80" font-weight="700" text-anchor="middle">#</text>
+<text x="627" y="125" font-size="16" fill="#546B80" font-weight="700" text-anchor="start">Method</text>
+<text x="1014" y="125" font-size="16" fill="#546B80" font-weight="700" text-anchor="end">AP ↑</text>
+<text x="1080" y="125" font-size="16" fill="#546B80" font-weight="700" text-anchor="end">AR ↑</text>
+<rect x="579" y="134" width="507" height="1" rx="0" fill="#D8E3EC"/>
+<rect x="574" y="140" width="517" height="34" rx="6" fill="#E6F0FF"/>
+<text x="597" y="163" font-size="18" fill="#174FA3" font-weight="700" text-anchor="middle">1</text>
+<text x="627" y="163" font-size="18" fill="#174FA3" font-weight="700" text-anchor="start">Auto-6DPose · Multi-view</text>
+<rect x="882" y="154" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="882" y="154" width="67.26" height="7" rx="3.5" fill="#377ADF"/>
+<text x="1014" y="163" font-size="18" fill="#174FA3" font-weight="700" text-anchor="end">88.5</text>
+<text x="1080" y="163" font-size="18" fill="#174FA3" font-weight="700" text-anchor="end">86.5</text>
+<rect x="574" y="176" width="517" height="34" rx="6" fill="#F7F9FC"/>
+<text x="597" y="199" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">2</text>
+<text x="627" y="199" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">FRTPose-WAPR.v2</text>
+<rect x="882" y="190" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="882" y="190" width="64.52" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="1014" y="199" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">84.9</text>
+<text x="1080" y="199" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">83.7</text>
+<text x="597" y="235" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">3</text>
+<text x="627" y="235" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">FRTPose-WAPR</text>
+<rect x="882" y="226" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="882" y="226" width="64.07" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="1014" y="235" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">84.3</text>
+<text x="1080" y="235" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">83.4</text>
+<rect x="574" y="248" width="517" height="34" rx="6" fill="#F7F9FC"/>
+<text x="597" y="271" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">4</text>
+<text x="627" y="271" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">WAPR.v2</text>
+<rect x="882" y="262" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="882" y="262" width="63.31" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="1014" y="271" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">83.3</text>
+<text x="1080" y="271" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">82.4</text>
+<text x="597" y="307" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">5</text>
+<text x="627" y="307" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">FRTPose.v1</text>
+<rect x="882" y="298" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="882" y="298" width="62.17" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="1014" y="307" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">81.8</text>
+<text x="1080" y="307" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">81.8</text>
+<rect x="20" y="340" width="535" height="266" rx="12" fill="#FFFFFF"/>
+<rect x="37" y="357" width="4" height="20" rx="2" fill="#6035A4"/>
+<text x="52" y="374" font-size="21" fill="#152D46" font-weight="700" text-anchor="start">Multi 2D  ·  RGB</text>
+<text x="52" y="403" font-size="16" fill="#546B80" font-weight="700" text-anchor="middle">#</text>
+<text x="82" y="403" font-size="16" fill="#546B80" font-weight="700" text-anchor="start">Method</text>
+<text x="469" y="403" font-size="16" fill="#546B80" font-weight="700" text-anchor="end">AP ↑</text>
+<text x="535" y="403" font-size="16" fill="#546B80" font-weight="700" text-anchor="end">AR ↑</text>
+<rect x="34" y="412" width="507" height="1" rx="0" fill="#D8E3EC"/>
+<rect x="29" y="418" width="517" height="34" rx="6" fill="#F1EAFF"/>
+<text x="52" y="441" font-size="18" fill="#6035A4" font-weight="700" text-anchor="middle">1</text>
+<text x="82" y="441" font-size="18" fill="#6035A4" font-weight="700" text-anchor="start">Auto-6DPose · Multi-view</text>
+<rect x="337" y="432" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="337" y="432" width="60.8" height="7" rx="3.5" fill="#895DDA"/>
+<text x="469" y="441" font-size="18" fill="#6035A4" font-weight="700" text-anchor="end">80.0</text>
+<text x="535" y="441" font-size="18" fill="#6035A4" font-weight="700" text-anchor="end">77.9</text>
+<rect x="29" y="454" width="517" height="34" rx="6" fill="#F1EAFF"/>
+<text x="52" y="477" font-size="18" fill="#6035A4" font-weight="700" text-anchor="middle">2</text>
+<text x="82" y="477" font-size="18" fill="#6035A4" font-weight="700" text-anchor="start">Auto-6DPose · Single-view</text>
+<rect x="337" y="468" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="337" y="468" width="54.95" height="7" rx="3.5" fill="#895DDA"/>
+<text x="469" y="477" font-size="18" fill="#6035A4" font-weight="700" text-anchor="end">72.3</text>
+<text x="535" y="477" font-size="18" fill="#6035A4" font-weight="700" text-anchor="end">71.1</text>
+<text x="52" y="513" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">3</text>
+<text x="82" y="513" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">Metric6D · Single-view</text>
+<rect x="337" y="504" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="337" y="504" width="54.87" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="469" y="513" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">72.2</text>
+<text x="535" y="513" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">72.2</text>
+<rect x="29" y="526" width="517" height="34" rx="6" fill="#F7F9FC"/>
+<text x="52" y="549" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">4</text>
+<text x="82" y="549" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">3PTv2</text>
+<rect x="337" y="540" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="337" y="540" width="53.35" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="469" y="549" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">70.2</text>
+<text x="535" y="549" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">—</text>
+<text x="52" y="585" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">5</text>
+<text x="82" y="585" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">3PT-Pose</text>
+<rect x="337" y="576" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="337" y="576" width="52.36" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="469" y="585" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">68.9</text>
+<text x="535" y="585" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">—</text>
+<rect x="565" y="340" width="535" height="266" rx="12" fill="#FFFFFF"/>
+<rect x="582" y="357" width="4" height="20" rx="2" fill="#6035A4"/>
+<text x="597" y="374" font-size="21" fill="#152D46" font-weight="700" text-anchor="start">Multi 2D  ·  RGB-D</text>
+<text x="597" y="403" font-size="16" fill="#546B80" font-weight="700" text-anchor="middle">#</text>
+<text x="627" y="403" font-size="16" fill="#546B80" font-weight="700" text-anchor="start">Method</text>
+<text x="1014" y="403" font-size="16" fill="#546B80" font-weight="700" text-anchor="end">AP ↑</text>
+<text x="1080" y="403" font-size="16" fill="#546B80" font-weight="700" text-anchor="end">AR ↑</text>
+<rect x="579" y="412" width="507" height="1" rx="0" fill="#D8E3EC"/>
+<rect x="574" y="418" width="517" height="34" rx="6" fill="#F1EAFF"/>
+<text x="597" y="441" font-size="18" fill="#6035A4" font-weight="700" text-anchor="middle">1</text>
+<text x="627" y="441" font-size="18" fill="#6035A4" font-weight="700" text-anchor="start">Auto-6DPose · Multi-view</text>
+<rect x="882" y="432" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="882" y="432" width="70.15" height="7" rx="3.5" fill="#895DDA"/>
+<text x="1014" y="441" font-size="18" fill="#6035A4" font-weight="700" text-anchor="end">92.3</text>
+<text x="1080" y="441" font-size="18" fill="#6035A4" font-weight="700" text-anchor="end">89.4</text>
+<rect x="574" y="454" width="517" height="34" rx="6" fill="#F7F9FC"/>
+<text x="597" y="477" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">2</text>
+<text x="627" y="477" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">PoseLoop-Zero-MV</text>
+<rect x="882" y="468" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="882" y="468" width="69.16" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="1014" y="477" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">91.0</text>
+<text x="1080" y="477" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">88.3</text>
+<rect x="574" y="490" width="517" height="34" rx="6" fill="#F1EAFF"/>
+<text x="597" y="513" font-size="18" fill="#6035A4" font-weight="700" text-anchor="middle">3</text>
+<text x="627" y="513" font-size="18" fill="#6035A4" font-weight="700" text-anchor="start">Auto-6DPose · Single-view</text>
+<rect x="882" y="504" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="882" y="504" width="66.27" height="7" rx="3.5" fill="#895DDA"/>
+<text x="1014" y="513" font-size="18" fill="#6035A4" font-weight="700" text-anchor="end">87.2</text>
+<text x="1080" y="513" font-size="18" fill="#6035A4" font-weight="700" text-anchor="end">85.5</text>
+<rect x="574" y="526" width="517" height="34" rx="6" fill="#F7F9FC"/>
+<text x="597" y="549" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">4</text>
+<text x="627" y="549" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">CIPE-6D++</text>
+<rect x="882" y="540" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="882" y="540" width="65.36" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="1014" y="549" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">86.0</text>
+<text x="1080" y="549" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">85.2</text>
+<text x="597" y="585" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">5</text>
+<text x="627" y="585" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">FRTPose-WAPR.v2</text>
+<rect x="882" y="576" width="76" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="882" y="576" width="65.06" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="1014" y="585" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">85.6</text>
+<text x="1080" y="585" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">84.4</text>
+<rect x="20" y="671" width="1080" height="266" rx="12" fill="#FFFFFF"/>
+<rect x="37" y="688" width="4" height="20" rx="2" fill="#914500"/>
+<text x="52" y="705" font-size="21" fill="#152D46" font-weight="700" text-anchor="start">RGB-D</text>
+<text x="24" y="652" font-size="27" fill="#152D46" font-weight="700" text-anchor="start">BOP-Industrial</text>
+<text x="1094" y="649" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">Detection AP     ·     %</text>
+<text x="52" y="734" font-size="16" fill="#546B80" font-weight="700" text-anchor="middle">#</text>
+<text x="82" y="734" font-size="16" fill="#546B80" font-weight="700" text-anchor="start">Method</text>
+<text x="746" y="734" font-size="16" fill="#546B80" font-weight="700" text-anchor="end">AP ↑</text>
+<text x="851" y="734" font-size="16" fill="#546B80" font-weight="700" text-anchor="end">IPD</text>
+<text x="966" y="734" font-size="16" fill="#546B80" font-weight="700" text-anchor="end">XYZ-IBD</text>
+<text x="1078" y="734" font-size="16" fill="#546B80" font-weight="700" text-anchor="end">ITODD-MV</text>
+<rect x="34" y="743" width="1052" height="1" rx="0" fill="#D8E3EC"/>
+<text x="52" y="772" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">1</text>
+<text x="82" y="772" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">FRTPose-WAPR.v2 · Multi-view</text>
+<rect x="504" y="763" width="186" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="504" y="763" width="155.12" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="746" y="772" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">83.4</text>
+<text x="851" y="772" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">92.6</text>
+<text x="966" y="772" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">74.4</text>
+<text x="1078" y="772" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">83.1</text>
+<rect x="29" y="785" width="1062" height="34" rx="6" fill="#FFF0D6"/>
+<text x="52" y="808" font-size="18" fill="#914500" font-weight="700" text-anchor="middle">2</text>
+<text x="82" y="808" font-size="18" fill="#914500" font-weight="700" text-anchor="start">Auto-6DPose · Multi-view</text>
+<rect x="504" y="799" width="186" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="504" y="799" width="153.08" height="7" rx="3.5" fill="#DE841B"/>
+<text x="746" y="808" font-size="18" fill="#914500" font-weight="700" text-anchor="end">82.3</text>
+<text x="851" y="808" font-size="18" fill="#914500" font-weight="700" text-anchor="end">90.9</text>
+<text x="966" y="808" font-size="18" fill="#914500" font-weight="700" text-anchor="end">73.1</text>
+<text x="1078" y="808" font-size="18" fill="#914500" font-weight="700" text-anchor="end">82.9</text>
+<text x="52" y="844" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">3</text>
+<text x="82" y="844" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">FRTPose-WAPR · Multi-cam</text>
+<rect x="504" y="835" width="186" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="504" y="835" width="147.31" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="746" y="844" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">79.2</text>
+<text x="851" y="844" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">91.8</text>
+<text x="966" y="844" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">67.8</text>
+<text x="1078" y="844" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">78.2</text>
+<rect x="29" y="857" width="1062" height="34" rx="6" fill="#F7F9FC"/>
+<text x="52" y="880" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">4</text>
+<text x="82" y="880" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">FRTPose-WAPR.v2 · Default, single-view</text>
+<rect x="504" y="871" width="186" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="504" y="871" width="132.8" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="746" y="880" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">71.4</text>
+<text x="851" y="880" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">60.8</text>
+<text x="966" y="880" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">74.4</text>
+<text x="1078" y="880" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">79.0</text>
+<text x="52" y="916" font-size="18" fill="#546B80" font-weight="400" text-anchor="middle">5</text>
+<text x="82" y="916" font-size="18" fill="#152D46" font-weight="400" text-anchor="start">FRTPose-WAPR · Default, single-view</text>
+<rect x="504" y="907" width="186" height="7" rx="3.5" fill="#DCE6EF"/>
+<rect x="504" y="907" width="126.48" height="7" rx="3.5" fill="#93A6BD"/>
+<text x="746" y="916" font-size="18" fill="#152D46" font-weight="700" text-anchor="end">68.0</text>
+<text x="851" y="916" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">58.3</text>
+<text x="966" y="916" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">67.4</text>
+<text x="1078" y="916" font-size="18" fill="#546B80" font-weight="400" text-anchor="end">78.2</text>
+<text x="22" y="958" font-size="16" fill="#546B80" font-weight="400" text-anchor="start">25 Dec 2026    ·    Ranked by detection AP within each comparison</text>
+</svg>

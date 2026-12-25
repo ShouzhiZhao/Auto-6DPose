@@ -1,0 +1,19 @@
+{
+  "bytes": 3414851144,
+  "filename": "model.pt",
+  "format": "everypose.v11xtra.inference.1",
+  "nonpersistent_buffers": 4,
+  "original_sha256": "307222538bb7cdb827279752a3093278978f8a669e846c44b368c2f090281923",
+  "parameter_tensors": 1654,
+  "parameters": 853505529,
+  "parameters_sha256": "5e33269a6963edec1d9e979a23651537ec57a88653ccda50bd91ed6a21ac9661",
+  "persistent_buffers": 25,
+  "readback_sha256": "14b87fed5fcf9b63c2d1af1f805d135bfb8686aa96f565dda69ca8915b39d8f4",
+  "receipt_sha256": "b54b5ba76b3440df1b840a768716c128e870cbf17982a524ca158664dd31a065",
+  "sha256": "f48bc46c13ed172aaa10d982a45b702e760a810666ae69b54c34f3457e360119",
+  "slots": 128,
+  "stage": "v11xtra",
+  "state_sha256": "00479caf95dd4864e5ce480a0fc5f68b4a15de5d45b4042069285944f6fd219a",
+  "step": 70200,
+  "vision_sha": "8aa4cbddda325040fc78db2c272754af6ebe8ff2c55f6ec4f1964d8890f66035"
+}

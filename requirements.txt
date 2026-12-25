@@ -1,0 +1,8 @@
+# Use a CUDA PyTorch build with a matching Triton before installing these.
+numpy==2.1.0
+scipy==1.15.3; python_version < "3.11"
+scipy==1.17.0; python_version >= "3.11"
+opencv-python-headless==4.12.0.88
+Pillow==12.1.1
+trimesh==4.11.0
+pycocotools>=2.0.8
