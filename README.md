@@ -206,6 +206,10 @@ For RGB-D, add `depth` and `depth_scale` to the view. For a calibrated rig, incl
 - [Multi-GPU batch inference](docs/inference.md#batch-inference)
 - [Checkpoint metadata](MODEL.json) and [network construction](infer_pose.py)
 
+## License
+
+This repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Bundled DINOv3 materials remain subject to the [DINOv3 License](.deps_dino/LICENSE.md).
+
 ## Acknowledgments
 
 The banner and architecture example use [LINEMOD](https://bop.felk.cvut.cz/datasets/) data from Hinterstoisser et al., ACCV 2012. The model uses Meta’s DINOv3. The bundled DINOv3 materials are subject to the [DINOv3 License](.deps_dino/LICENSE.md).
