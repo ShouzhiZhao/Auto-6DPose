@@ -23,7 +23,13 @@
 
 <a name="teaser"></a>
 
-https://github.com/user-attachments/assets/43f167a6-06f2-40fb-9321-6c53ac7a73de
+https://github.com/user-attachments/assets/b6672fc9-f197-4374-80ca-04228bcc28d1
+
+
+
+
+
+
 
 Choose **standard** or **high-precision** inference for the same image or calibrated rig. Both modes use the same weights. High-precision mode spends more time checking candidate identities and refining poses. The gain depends on the available image and geometric evidence.
 
