@@ -1,0 +1,182 @@
+{
+  "detection": {
+    "leaderboard": "https://bop.felk.cvut.cz/leaderboards/pose-detection-unseen-bop24/bop-classic-core/",
+    "page_sha256": "d9d56aa4cf4611e161c03039cdfb06a60f713b616ed3e0ea4b99c095bf725aff",
+    "visible_rows": [
+      {
+        "configuration": "Classic-Single-Multi2D-RGBD",
+        "method": 2113,
+        "average": 0.87185012,
+        "datasets": {
+          "lmo": 0.82407827,
+          "tless": 0.86242595,
+          "tudl": 0.98820164,
+          "icbin": 0.74077421,
+          "itodd": 0.87158676,
+          "hb": 0.89135287,
+          "ycbv": 0.92453114
+        }
+      },
+      {
+        "configuration": "Classic-Multi-Multi2D-RGBD",
+        "method": 2116,
+        "average": 0.92249536,
+        "datasets": {
+          "lmo": 0.86094936,
+          "tless": 0.93487861,
+          "tudl": 0.98820164,
+          "icbin": 0.84767633,
+          "itodd": 0.87875971,
+          "hb": 0.97482086,
+          "ycbv": 0.97218099
+        }
+      },
+      {
+        "configuration": "Classic-Multi-Multi2D-RGB",
+        "method": 2117,
+        "average": 0.79963117,
+        "datasets": {
+          "lmo": 0.75667299,
+          "tless": 0.93778098,
+          "tudl": 0.80184294,
+          "icbin": 0.72886394,
+          "itodd": 0.61751544,
+          "hb": 0.92809401,
+          "ycbv": 0.82664788
+        }
+      },
+      {
+        "configuration": "Classic-Single-Multi2D-RGB",
+        "method": 2119,
+        "average": 0.72297021,
+        "datasets": {
+          "lmo": 0.68931321,
+          "tless": 0.81967028,
+          "tudl": 0.80303176,
+          "icbin": 0.51747488,
+          "itodd": 0.61692138,
+          "hb": 0.81344831,
+          "ycbv": 0.80093167
+        }
+      },
+      {
+        "configuration": "Classic-Multi-Default-RGBD",
+        "method": 2121,
+        "average": 0.88536885,
+        "datasets": {
+          "lmo": 0.84119478,
+          "tless": 0.90963792,
+          "tudl": 0.94769874,
+          "icbin": 0.8030172,
+          "itodd": 0.75047614,
+          "hb": 0.97321191,
+          "ycbv": 0.97234524
+        }
+      },
+      {
+        "configuration": "Classic-Multi-Default-RGB",
+        "method": 2122,
+        "average": 0.72215894,
+        "datasets": {
+          "lmo": 0.71862244,
+          "tless": 0.86365665,
+          "tudl": 0.72280712,
+          "icbin": 0.54159348,
+          "itodd": 0.48075131,
+          "hb": 0.91664106,
+          "ycbv": 0.81104054
+        }
+      }
+    ]
+  },
+  "localization": {
+    "leaderboard": "https://bop.felk.cvut.cz/leaderboards/pose-estimation-unseen-bop23/bop-classic-core/",
+    "page_sha256": "66b079cdfe6041f30855f7f38addde1c7aafe80466f2aec5ed0356fff232bb45",
+    "visible_rows": [
+      {
+        "configuration": "Classic-Single-Multi2D-RGBD",
+        "method": 2113,
+        "average": 0.85508965,
+        "datasets": {
+          "lmo": 0.79089273,
+          "tless": 0.84978826,
+          "tudl": 0.96505,
+          "icbin": 0.72596305,
+          "itodd": 0.82337937,
+          "hb": 0.9186728,
+          "ycbv": 0.91188132
+        }
+      },
+      {
+        "configuration": "Classic-Multi-Multi2D-RGBD",
+        "method": 2116,
+        "average": 0.89377153,
+        "datasets": {
+          "lmo": 0.81376932,
+          "tless": 0.89589237,
+          "tudl": 0.96505,
+          "icbin": 0.8201773,
+          "itodd": 0.82984764,
+          "hb": 0.97228016,
+          "ycbv": 0.95938394
+        }
+      },
+      {
+        "configuration": "Classic-Multi-Multi2D-RGB",
+        "method": 2117,
+        "average": 0.77938419,
+        "datasets": {
+          "lmo": 0.71062514,
+          "tless": 0.91210338,
+          "tudl": 0.77146111,
+          "icbin": 0.72742441,
+          "itodd": 0.58547079,
+          "hb": 0.92450716,
+          "ycbv": 0.82409734
+        }
+      },
+      {
+        "configuration": "Classic-Single-Multi2D-RGB",
+        "method": 2119,
+        "average": 0.71090547,
+        "datasets": {
+          "lmo": 0.65944637,
+          "tless": 0.79444496,
+          "tudl": 0.77146111,
+          "icbin": 0.52592199,
+          "itodd": 0.58679601,
+          "hb": 0.8383681,
+          "ycbv": 0.79989975
+        }
+      },
+      {
+        "configuration": "Classic-Multi-Default-RGBD",
+        "method": 2121,
+        "average": 0.86519515,
+        "datasets": {
+          "lmo": 0.79751557,
+          "tless": 0.86652603,
+          "tudl": 0.92397778,
+          "icbin": 0.79165547,
+          "itodd": 0.74779568,
+          "hb": 0.97044376,
+          "ycbv": 0.95845177
+        }
+      },
+      {
+        "configuration": "Classic-Multi-Default-RGB",
+        "method": 2122,
+        "average": 0.72405262,
+        "datasets": {
+          "lmo": 0.67514187,
+          "tless": 0.82516737,
+          "tudl": 0.69461667,
+          "icbin": 0.6327081,
+          "itodd": 0.49892798,
+          "hb": 0.92002045,
+          "ycbv": 0.82178592
+        }
+      }
+    ]
+  }
+}

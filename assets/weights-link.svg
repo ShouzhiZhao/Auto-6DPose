@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="40" viewBox="0 0 110 40" role="img" aria-labelledby="title">
+  <title id="title">Weights</title>
+  <rect x=".5" y=".5" width="109" height="39" rx="9" fill="#172a42" stroke="#45617a"/>
+  <path d="M21 10v14m-6-6 6 6 6-6M12 25v4h18v-4" fill="none" stroke="#FFD166" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="39" y="25" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="white">Weights</text>
+</svg>

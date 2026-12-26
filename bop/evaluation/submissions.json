@@ -1,0 +1,1745 @@
+[
+  {
+    "method": 2116,
+    "submission": 57574,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57574/",
+    "csv_sha256": "3f697a90c5e9877dc83fb7fafa1659c5f61cc52270be32f5f49350ca71a02720",
+    "config": "Industrial-Multi-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "ipd",
+    "public_scores": {
+      "AP": 0.909,
+      "AP_25": 0.895,
+      "AP_25_mm": 0.771,
+      "AP_MSPD": 0.922,
+      "AP_MSSD": 0.895,
+      "AP_MSSD_mm": 0.771,
+      "average_time_per_image": 87.13
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "ed4a34301c3a38a2a1d673ee5a0df58543eac2768c4f50475051fffed6b83974"
+  },
+  {
+    "method": 2116,
+    "submission": 57575,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57575/",
+    "csv_sha256": "6a5a5871874f6d2f5aec14cbc2a7d9a53a7f4073c203a0a0d1efac91ac330114",
+    "config": "Industrial-Multi-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "itoddmv",
+    "public_scores": {
+      "AP": 0.829,
+      "AP_25": 0.838,
+      "AP_25_mm": 0.767,
+      "AP_MSPD": 0.821,
+      "AP_MSSD": 0.838,
+      "AP_MSSD_mm": 0.767,
+      "average_time_per_image": 83.519
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "e9f190c6d65933b1edb4d848a49e1df7e34831425cf36252172abf4d27eb5ec0"
+  },
+  {
+    "method": 2116,
+    "submission": 57576,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57576/",
+    "csv_sha256": "0009393ae8426d72e0847796b8f0e0638876c7f857ce8c166203dce8c4dfac67",
+    "config": "Industrial-Multi-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "xyzibd",
+    "public_scores": {
+      "AP": 0.731,
+      "AP_25": 0.729,
+      "AP_25_mm": 0.69,
+      "AP_MSPD": 0.732,
+      "AP_MSSD": 0.729,
+      "AP_MSSD_mm": 0.69,
+      "average_time_per_image": 177.878
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "9eb21154ecd1298b75b212d003b8968c4cf735d737253afd7faf6661cc6209bb"
+  },
+  {
+    "method": 2113,
+    "submission": 57580,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57580/",
+    "csv_sha256": "cb33043c13a7fe638e7d89ad450763e466ececebd35510fff20743a294b24942",
+    "config": "Classic-Single-Multi2D-RGBD",
+    "task": "Localization",
+    "dataset": "hb",
+    "public_scores": {
+      "AR": 0.919,
+      "AR_MSPD": 0.934,
+      "AR_MSSD": 0.931,
+      "AR_VSD": 0.892,
+      "average_time_per_image": 198.178
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "fa5c2cc6378b62bf4455ead566e47028b90291e1516b7967bab65dd040494b90"
+  },
+  {
+    "method": 2113,
+    "submission": 57581,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57581/",
+    "csv_sha256": "f3e0085eef6cc3e54de80a53660c6e17c5f5b9de51018be17de0fc491122fad4",
+    "config": "Classic-Single-Multi2D-RGBD",
+    "task": "Localization",
+    "dataset": "icbin",
+    "public_scores": {
+      "AR": 0.726,
+      "AR_MSPD": 0.734,
+      "AR_MSSD": 0.739,
+      "AR_VSD": 0.705,
+      "average_time_per_image": 199.701
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "757e1fb8196160de5ad95cb4feb1ac0fcb549dbbeb01ef75ab7056bc259db987"
+  },
+  {
+    "method": 2113,
+    "submission": 57582,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57582/",
+    "csv_sha256": "4a8ac16a0765a0bb182f66e966658f646d2f0e695a68355b70db0988e1490728",
+    "config": "Classic-Single-Multi2D-RGBD",
+    "task": "Localization",
+    "dataset": "itodd",
+    "public_scores": {
+      "AR": 0.823,
+      "AR_MSPD": 0.863,
+      "AR_MSSD": 0.862,
+      "AR_VSD": 0.745,
+      "average_time_per_image": 159.631
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "71bef82456c285134a470ec28b5043824cd508811518487000742c97b935893f"
+  },
+  {
+    "method": 2113,
+    "submission": 57583,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57583/",
+    "csv_sha256": "11fcb8d557f64ebf743bdc568b84c7f132748d8f456e87d392facf7f376dd9a6",
+    "config": "Classic-Single-Multi2D-RGBD",
+    "task": "Localization",
+    "dataset": "lmo",
+    "public_scores": {
+      "AR": 0.791,
+      "AR_MSPD": 0.883,
+      "AR_MSSD": 0.848,
+      "AR_VSD": 0.641,
+      "average_time_per_image": 130.784
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "dfc7f7b7cd57af73ac347c1ebf01a23569ac54928d083c1f99bde2efd2e6c469"
+  },
+  {
+    "method": 2113,
+    "submission": 57584,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57584/",
+    "csv_sha256": "01f364e2980836eab2777528bb07dd9d4a77267984374eac800d416213244dcd",
+    "config": "Classic-Single-Multi2D-RGBD",
+    "task": "Localization",
+    "dataset": "tless",
+    "public_scores": {
+      "AR": 0.85,
+      "AR_MSPD": 0.889,
+      "AR_MSSD": 0.869,
+      "AR_VSD": 0.792,
+      "average_time_per_image": 179.993
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "692cef8f98cc9ed91b2a9baca6d726794cb9cc213b42ffaa27fe7c445020c94b"
+  },
+  {
+    "method": 2113,
+    "submission": 57585,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57585/",
+    "csv_sha256": "4394a7b2d3e6f98d129034f3286d46e34a2fcbd3c34e8ba2a27b27f924c2a384",
+    "config": "Classic-Single-Multi2D-RGBD",
+    "task": "Localization",
+    "dataset": "tudl",
+    "public_scores": {
+      "AR": 0.965,
+      "AR_MSPD": 0.992,
+      "AR_MSSD": 0.992,
+      "AR_VSD": 0.911,
+      "average_time_per_image": 77.556
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "94bbef7fbb4eb51ddda121223c0d26445971f3ffd550e7281aa3d1342a2e6e81"
+  },
+  {
+    "method": 2113,
+    "submission": 57586,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57586/",
+    "csv_sha256": "f5307130fd05d0c33f381bcc928970d3042bda6986ae592ed5b652aa5188d3a2",
+    "config": "Classic-Single-Multi2D-RGBD",
+    "task": "Localization",
+    "dataset": "ycbv",
+    "public_scores": {
+      "AR": 0.912,
+      "AR_MSPD": 0.905,
+      "AR_MSSD": 0.944,
+      "AR_VSD": 0.887,
+      "average_time_per_image": 142.454
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "d45c0a10ad8dbd45f02b9fb657cddc606a4c9cad69d1526001bac6fc0d11d714"
+  },
+  {
+    "method": 2113,
+    "submission": 57587,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57587/",
+    "csv_sha256": "90e28559b1b51e760386699d2e1efe5a604f306621edf8ab439bb9e527841425",
+    "config": "Classic-Single-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "ycbv",
+    "public_scores": {
+      "AP": 0.925,
+      "AP_25": 0.949,
+      "AP_25_mm": 0.711,
+      "AP_MSPD": 0.9,
+      "AP_MSSD": 0.949,
+      "AP_MSSD_mm": 0.711,
+      "average_time_per_image": 142.454
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "9e85a0de670f97555ce646cb844aee0badfdd9511535eb7ec27f99ddd00aa004"
+  },
+  {
+    "method": 2113,
+    "submission": 57588,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57588/",
+    "csv_sha256": "d24853ec8df50c61879234d19ad18758f5422be0e994a1513c7327c69373d164",
+    "config": "Classic-Single-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "hb",
+    "public_scores": {
+      "AP": 0.891,
+      "AP_25": 0.889,
+      "AP_25_mm": 0.654,
+      "AP_MSPD": 0.894,
+      "AP_MSSD": 0.889,
+      "AP_MSSD_mm": 0.654,
+      "average_time_per_image": 198.178
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "1c34559777da5a09b1b0989d95e96082dfab377513a8429806a2d8a2f804beda"
+  },
+  {
+    "method": 2113,
+    "submission": 57589,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57589/",
+    "csv_sha256": "03df2fd4fa9f1f099374520b5afb56fae046ec283b9208b8538ae847749b089d",
+    "config": "Classic-Single-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "icbin",
+    "public_scores": {
+      "AP": 0.741,
+      "AP_25": 0.755,
+      "AP_25_mm": 0.324,
+      "AP_MSPD": 0.727,
+      "AP_MSSD": 0.755,
+      "AP_MSSD_mm": 0.324,
+      "average_time_per_image": 199.7
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "6d1edec5fdd711e9d472be8ecc87f33cc1ead8ea8237fe254b02cf6b2e579d62"
+  },
+  {
+    "method": 2113,
+    "submission": 57590,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57590/",
+    "csv_sha256": "e1065ba8d71949d4ce4110a6a1b74bcd7fe43e914090620cbe55f20f0832cea3",
+    "config": "Classic-Single-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "itodd",
+    "public_scores": {
+      "AP": 0.872,
+      "AP_25": 0.881,
+      "AP_25_mm": 0.812,
+      "AP_MSPD": 0.862,
+      "AP_MSSD": 0.881,
+      "AP_MSSD_mm": 0.812,
+      "average_time_per_image": 159.631
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "9a2f011679c6f4cd380a4e4828f1c444e4e3e73ddf7926ea40751bb24ffd181a"
+  },
+  {
+    "method": 2113,
+    "submission": 57591,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57591/",
+    "csv_sha256": "11cfab6ca62646938d32ee216d70e138a88f8b3edcdfa7c48a05b1714d84c279",
+    "config": "Classic-Single-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "lmo",
+    "public_scores": {
+      "AP": 0.824,
+      "AP_25": 0.805,
+      "AP_25_mm": 0.374,
+      "AP_MSPD": 0.843,
+      "AP_MSSD": 0.805,
+      "AP_MSSD_mm": 0.374,
+      "average_time_per_image": 130.783
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "a106632d5642e78e43e02883ece106b40cfdf489493a8711629c05134864cd42"
+  },
+  {
+    "method": 2113,
+    "submission": 57592,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57592/",
+    "csv_sha256": "480e92f9b368828842f896d36635e09c4efcdbf0fdf5d153f222fafe77244aad",
+    "config": "Classic-Single-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "tless",
+    "public_scores": {
+      "AP": 0.862,
+      "AP_25": 0.854,
+      "AP_25_mm": 0.728,
+      "AP_MSPD": 0.871,
+      "AP_MSSD": 0.854,
+      "AP_MSSD_mm": 0.728,
+      "average_time_per_image": 179.993
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "fd31e4d0d12e55c68ffa611e6c46f32419becb91f22a1d761be3b2e5ed109892"
+  },
+  {
+    "method": 2113,
+    "submission": 57593,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57593/",
+    "csv_sha256": "a4b3132553a13929c57f1c903fa5aee3c583e8f73e041e1965169ae8b4701ab4",
+    "config": "Classic-Single-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "tudl",
+    "public_scores": {
+      "AP": 0.988,
+      "AP_25": 0.988,
+      "AP_25_mm": 0.612,
+      "AP_MSPD": 0.989,
+      "AP_MSSD": 0.988,
+      "AP_MSSD_mm": 0.612,
+      "average_time_per_image": 77.555
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "5ddd232bfde07d9180fc3bc53629c146cb7858591d24a11efe564a8bb9269c79"
+  },
+  {
+    "method": 2117,
+    "submission": 57596,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57596/",
+    "csv_sha256": "bb45fe7cd8acef01766fe2d350f3287c90393da521c48a8ce978b1eed71f37f8",
+    "config": "Classic-Multi-Multi2D-RGB",
+    "task": "Detection",
+    "dataset": "hb",
+    "public_scores": {
+      "AP": 0.928,
+      "AP_25": 0.88,
+      "AP_25_mm": 0.378,
+      "AP_MSPD": 0.976,
+      "AP_MSSD": 0.88,
+      "AP_MSSD_mm": 0.378,
+      "average_time_per_image": 137.76
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "0744ece430bbd9dac77804c005b1b36aeb6ab55e328962ab666e9221b10c9029"
+  },
+  {
+    "method": 2117,
+    "submission": 57597,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57597/",
+    "csv_sha256": "32cadffc327c72aa8a1dfec95918e3231810644e4d5975788f531012ece69735",
+    "config": "Classic-Multi-Multi2D-RGB",
+    "task": "Detection",
+    "dataset": "icbin",
+    "public_scores": {
+      "AP": 0.729,
+      "AP_25": 0.724,
+      "AP_25_mm": 0.212,
+      "AP_MSPD": 0.734,
+      "AP_MSSD": 0.724,
+      "AP_MSSD_mm": 0.212,
+      "average_time_per_image": 113.887
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "d517d5e40ceb180a834e78543b906413180ac0b439a8be68b13d24ea9510dfa2"
+  },
+  {
+    "method": 2117,
+    "submission": 57598,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57598/",
+    "csv_sha256": "9c90535dc72343c424effad95af8df8d350d9ab97a5b38e732e5bffae753dee5",
+    "config": "Classic-Multi-Multi2D-RGB",
+    "task": "Detection",
+    "dataset": "itodd",
+    "public_scores": {
+      "AP": 0.618,
+      "AP_25": 0.517,
+      "AP_25_mm": 0.261,
+      "AP_MSPD": 0.718,
+      "AP_MSSD": 0.517,
+      "AP_MSSD_mm": 0.261,
+      "average_time_per_image": 93.219
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "54255fc4eeb321a7c5e81bfcbda72b2d6a9a9ccabd303a1f95110d87b62188d0"
+  },
+  {
+    "method": 2117,
+    "submission": 57599,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57599/",
+    "csv_sha256": "97db2a53eb854f94e9d4e2333eb1a86061ae0235c1f1426523a2b130315a665e",
+    "config": "Classic-Multi-Multi2D-RGB",
+    "task": "Detection",
+    "dataset": "lmo",
+    "public_scores": {
+      "AP": 0.757,
+      "AP_25": 0.69,
+      "AP_25_mm": 0.186,
+      "AP_MSPD": 0.823,
+      "AP_MSSD": 0.69,
+      "AP_MSSD_mm": 0.186,
+      "average_time_per_image": 65.571
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "97784d6c5d55d67b11a131811fae5d22192aed7d3513f6368e45ec80503c523d"
+  },
+  {
+    "method": 2117,
+    "submission": 57600,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57600/",
+    "csv_sha256": "9451c9a1314d3c744a7c133e32f31f4bfe673ed70895eadf4015bde4cb8cef97",
+    "config": "Classic-Multi-Multi2D-RGB",
+    "task": "Detection",
+    "dataset": "tless",
+    "public_scores": {
+      "AP": 0.938,
+      "AP_25": 0.908,
+      "AP_25_mm": 0.766,
+      "AP_MSPD": 0.968,
+      "AP_MSSD": 0.908,
+      "AP_MSSD_mm": 0.766,
+      "average_time_per_image": 119.902
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "1ed49302b84715e977403de5e5773cbd61163ab8f2e6eadc590423fe52442600"
+  },
+  {
+    "method": 2117,
+    "submission": 57602,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57602/",
+    "csv_sha256": "9ed940f571936fbb98ef47e3dc481e3685eea2fbef70c87486414bdfc71a4f0a",
+    "config": "Classic-Multi-Multi2D-RGB",
+    "task": "Detection",
+    "dataset": "tudl",
+    "public_scores": {
+      "AP": 0.802,
+      "AP_25": 0.71,
+      "AP_25_mm": 0.034,
+      "AP_MSPD": 0.893,
+      "AP_MSSD": 0.71,
+      "AP_MSSD_mm": 0.034,
+      "average_time_per_image": 51.169
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "924d34cb3ec93b90f5ea91abd9ab63055d28e1706ec0ad3b51eeef20987ca629"
+  },
+  {
+    "method": 2117,
+    "submission": 57603,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57603/",
+    "csv_sha256": "5f2d357615c26a8b208631fea9e916ef6100b162f0a8c2302c7044f661ff605b",
+    "config": "Classic-Multi-Multi2D-RGB",
+    "task": "Detection",
+    "dataset": "ycbv",
+    "public_scores": {
+      "AP": 0.827,
+      "AP_25": 0.813,
+      "AP_25_mm": 0.356,
+      "AP_MSPD": 0.841,
+      "AP_MSSD": 0.813,
+      "AP_MSSD_mm": 0.356,
+      "average_time_per_image": 87.706
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "e0b189a3205409dab1c0db3a4deed0a915a742796bb653c733617334257eb6b5"
+  },
+  {
+    "method": 2117,
+    "submission": 57604,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57604/",
+    "csv_sha256": "a8e8a72b1e43803efb07f8b1eeef7c7a973bc30e0f4d7f4ee9c375dbaa5deaad",
+    "config": "Classic-Multi-Multi2D-RGB",
+    "task": "Localization",
+    "dataset": "hb",
+    "public_scores": {
+      "AR": 0.925,
+      "AR_MSPD": 0.989,
+      "AR_MSSD": 0.904,
+      "AR_VSD": 0.88,
+      "average_time_per_image": 137.761
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "ebda5c630837597e097980c758727c38c4459422a76ae57f1d445880b72497e8"
+  },
+  {
+    "method": 2117,
+    "submission": 57606,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57606/",
+    "csv_sha256": "27e14f9795cdf596c043b2d03e83cfef36df0685494eca0614695cebb02b9969",
+    "config": "Classic-Multi-Multi2D-RGB",
+    "task": "Localization",
+    "dataset": "icbin",
+    "public_scores": {
+      "AR": 0.727,
+      "AR_MSPD": 0.78,
+      "AR_MSSD": 0.76,
+      "AR_VSD": 0.643,
+      "average_time_per_image": 113.889
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "006f455e885d6944241b1c9314642e566a1d37be9c471b8a7f76e2f6cd87333e"
+  },
+  {
+    "method": 2117,
+    "submission": 57607,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57607/",
+    "csv_sha256": "01f2e9b73592f03710edce12518740b999ee6c691df01878056a3dacbb8c36fe",
+    "config": "Classic-Multi-Multi2D-RGB",
+    "task": "Localization",
+    "dataset": "itodd",
+    "public_scores": {
+      "AR": 0.585,
+      "AR_MSPD": 0.749,
+      "AR_MSSD": 0.524,
+      "AR_VSD": 0.483,
+      "average_time_per_image": 93.22
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "5e8289fcaa00f63d6bf0ad40934b8d86c15519dd6ae6c1bf48f7f655a11dda82"
+  },
+  {
+    "method": 2117,
+    "submission": 57608,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57608/",
+    "csv_sha256": "67b2d04d0154d18d69a3bb98e7575db6b04fc3186a970ee67dbec4cbfd3bdb31",
+    "config": "Classic-Multi-Multi2D-RGB",
+    "task": "Localization",
+    "dataset": "lmo",
+    "public_scores": {
+      "AR": 0.711,
+      "AR_MSPD": 0.857,
+      "AR_MSSD": 0.733,
+      "AR_VSD": 0.542,
+      "average_time_per_image": 65.572
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "998162a183d3128e83d87be4f9fa3a8ab92c08346649c8f6665499d2bd375e2b"
+  },
+  {
+    "method": 2117,
+    "submission": 57609,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57609/",
+    "csv_sha256": "5fc0332c24c3510f77df9d75df5eb13f3f0bd36ec6af8c485d4b0bc3df9d4ca2",
+    "config": "Classic-Multi-Multi2D-RGB",
+    "task": "Localization",
+    "dataset": "tless",
+    "public_scores": {
+      "AR": 0.912,
+      "AR_MSPD": 0.97,
+      "AR_MSSD": 0.898,
+      "AR_VSD": 0.869,
+      "average_time_per_image": 119.904
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "909ee08e994c3dfb1bb73d70a49520d596df13b327cd1c6a74860dd94cd44434"
+  },
+  {
+    "method": 2117,
+    "submission": 57610,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57610/",
+    "csv_sha256": "5dffe549053c0fbfa8267818c205af8f98c623ef2f4f8fbf0e5df86e1da6567c",
+    "config": "Classic-Multi-Multi2D-RGB",
+    "task": "Localization",
+    "dataset": "tudl",
+    "public_scores": {
+      "AR": 0.771,
+      "AR_MSPD": 0.91,
+      "AR_MSSD": 0.765,
+      "AR_VSD": 0.64,
+      "average_time_per_image": 51.169
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "1be983a0cd36f86e365f0ac7e28211c0314f5060c06dc1889575f608a0dad8a6"
+  },
+  {
+    "method": 2117,
+    "submission": 57612,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57612/",
+    "csv_sha256": "1891bf7e68074965786de58abf0f37d69733f78a4e0195a661f3296a7261bc56",
+    "config": "Classic-Multi-Multi2D-RGB",
+    "task": "Localization",
+    "dataset": "ycbv",
+    "public_scores": {
+      "AR": 0.824,
+      "AR_MSPD": 0.849,
+      "AR_MSSD": 0.848,
+      "AR_VSD": 0.776,
+      "average_time_per_image": 87.707
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "9b6d93684a3d566f0e6ae629231fef1e241d0454013dc877645708069544ff8d"
+  },
+  {
+    "method": 2116,
+    "submission": 57613,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57613/",
+    "csv_sha256": "a1ec85c33723e250903bf9103caf4740ed5f2f55e05b8a4c0666422f17c85e25",
+    "config": "Classic-Multi-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "hb",
+    "public_scores": {
+      "AP": 0.975,
+      "AP_25": 0.974,
+      "AP_25_mm": 0.739,
+      "AP_MSPD": 0.975,
+      "AP_MSSD": 0.974,
+      "AP_MSSD_mm": 0.739,
+      "average_time_per_image": 198.875
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "5c101453f2ee0485e0334b41156edf7211e62e2e7588f6fe4e4bd5f3db16317f"
+  },
+  {
+    "method": 2116,
+    "submission": 57614,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57614/",
+    "csv_sha256": "082a7d498bb542c9db151bb95dfc1fa710279b001f140b015acb26ccda4605d9",
+    "config": "Classic-Multi-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "icbin",
+    "public_scores": {
+      "AP": 0.848,
+      "AP_25": 0.857,
+      "AP_25_mm": 0.405,
+      "AP_MSPD": 0.838,
+      "AP_MSSD": 0.857,
+      "AP_MSSD_mm": 0.405,
+      "average_time_per_image": 200.55
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "e601b4e24df36322a1137a3d978714cd13fe897fd868ba4243904041bd850e35"
+  },
+  {
+    "method": 2116,
+    "submission": 57615,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57615/",
+    "csv_sha256": "1ae700cbeebdd6363be07407258b6bb395912d23bf5ae7aec25819a291f10ad8",
+    "config": "Classic-Multi-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "itodd",
+    "public_scores": {
+      "AP": 0.879,
+      "AP_25": 0.887,
+      "AP_25_mm": 0.822,
+      "AP_MSPD": 0.87,
+      "AP_MSSD": 0.887,
+      "AP_MSSD_mm": 0.822,
+      "average_time_per_image": 159.876
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "e2785fdb0b9c5b16dbfbc2ceaa92b74d0439fc3ed09698ada6ae73be45bd413e"
+  },
+  {
+    "method": 2116,
+    "submission": 57616,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57616/",
+    "csv_sha256": "7e4d5944b90cc323e00b5053c30ac265ec3b4215c05977bd23d203f8b8c7d79a",
+    "config": "Classic-Multi-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "lmo",
+    "public_scores": {
+      "AP": 0.861,
+      "AP_25": 0.843,
+      "AP_25_mm": 0.405,
+      "AP_MSPD": 0.879,
+      "AP_MSSD": 0.843,
+      "AP_MSSD_mm": 0.405,
+      "average_time_per_image": 131.428
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "411c80fdc68bcdd56165bdb3ae2f67042202a0e0b002b7b15d52106f648bc838"
+  },
+  {
+    "method": 2116,
+    "submission": 57618,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57618/",
+    "csv_sha256": "da9e21c0fbf6487d4e8e611a3d11682e7df88ad7170fa957c092846cbfc31e28",
+    "config": "Classic-Multi-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "tless",
+    "public_scores": {
+      "AP": 0.935,
+      "AP_25": 0.929,
+      "AP_25_mm": 0.795,
+      "AP_MSPD": 0.94,
+      "AP_MSSD": 0.929,
+      "AP_MSSD_mm": 0.795,
+      "average_time_per_image": 181.002
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "55b135609f37ef23e8419932bd8d70b420fa28a2b0a663b9d75251e901cdfc75"
+  },
+  {
+    "method": 2116,
+    "submission": 57619,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57619/",
+    "csv_sha256": "fd7768a0902ffa5b6594745445decd1aca4980fa631750d073a7bdfeead68b8d",
+    "config": "Classic-Multi-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "tudl",
+    "public_scores": {
+      "AP": 0.988,
+      "AP_25": 0.988,
+      "AP_25_mm": 0.612,
+      "AP_MSPD": 0.989,
+      "AP_MSSD": 0.988,
+      "AP_MSSD_mm": 0.612,
+      "average_time_per_image": 77.557
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "5ddd232bfde07d9180fc3bc53629c146cb7858591d24a11efe564a8bb9269c79"
+  },
+  {
+    "method": 2116,
+    "submission": 57621,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57621/",
+    "csv_sha256": "15989bf9171ba05426195944db693d6fd680226fc1efc589a111af24b2b87986",
+    "config": "Classic-Multi-Multi2D-RGBD",
+    "task": "Detection",
+    "dataset": "ycbv",
+    "public_scores": {
+      "AP": 0.972,
+      "AP_25": 0.982,
+      "AP_25_mm": 0.837,
+      "AP_MSPD": 0.962,
+      "AP_MSSD": 0.982,
+      "AP_MSSD_mm": 0.837,
+      "average_time_per_image": 143.022
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "249eb51018956ac0dd1dde462c32309f0354cc706972da09299f876b4de2a1fa"
+  },
+  {
+    "method": 2116,
+    "submission": 57622,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57622/",
+    "csv_sha256": "68b4f804694e96b56e643e243fc1a48a94bca70ab03bc07b769429521c709cc1",
+    "config": "Classic-Multi-Multi2D-RGBD",
+    "task": "Localization",
+    "dataset": "hb",
+    "public_scores": {
+      "AR": 0.972,
+      "AR_MSPD": 0.992,
+      "AR_MSSD": 0.991,
+      "AR_VSD": 0.933,
+      "average_time_per_image": 198.878
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "cff33d2cd145338635d16f4a3e9cba930e7bfcbaa1b584b9bd6e13983ead99b6"
+  },
+  {
+    "method": 2116,
+    "submission": 57623,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57623/",
+    "csv_sha256": "6aa63e10923f93cf83673f987063455f6d65cf1a543d9cf887397c730a03efb7",
+    "config": "Classic-Multi-Multi2D-RGBD",
+    "task": "Localization",
+    "dataset": "icbin",
+    "public_scores": {
+      "AR": 0.82,
+      "AR_MSPD": 0.865,
+      "AR_MSSD": 0.862,
+      "AR_VSD": 0.733,
+      "average_time_per_image": 200.553
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "00abea270d540cb115e61bd77375579e959d23928ae00c157f8ba6b88174eb13"
+  },
+  {
+    "method": 2116,
+    "submission": 57624,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57624/",
+    "csv_sha256": "4ef485a15e6fd5ed1b6753d1b4cc8a8d9ae1aec7ca83593dabfc906a0ede60a0",
+    "config": "Classic-Multi-Multi2D-RGBD",
+    "task": "Localization",
+    "dataset": "itodd",
+    "public_scores": {
+      "AR": 0.83,
+      "AR_MSPD": 0.871,
+      "AR_MSSD": 0.869,
+      "AR_VSD": 0.749,
+      "average_time_per_image": 159.878
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "c29d4f320aa70dc554d467060dcd50550ca94cbdb5b1a5d91d9d2b3efc48302e"
+  },
+  {
+    "method": 2116,
+    "submission": 57625,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57625/",
+    "csv_sha256": "310068ebefd4f72292ad4e057a350b005d42f63f0eff339edcf8b515298b5480",
+    "config": "Classic-Multi-Multi2D-RGBD",
+    "task": "Localization",
+    "dataset": "lmo",
+    "public_scores": {
+      "AR": 0.814,
+      "AR_MSPD": 0.914,
+      "AR_MSSD": 0.882,
+      "AR_VSD": 0.646,
+      "average_time_per_image": 131.43
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "f11fe28c37cd1b428d80fa570247597c6244d174f3fedc079b6d22e06d023e63"
+  },
+  {
+    "method": 2116,
+    "submission": 57627,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57627/",
+    "csv_sha256": "020f725cb42c660aae29de2dd639a4f0a989824cb6e486d4a0fca3c0b91c1fb6",
+    "config": "Classic-Multi-Multi2D-RGBD",
+    "task": "Localization",
+    "dataset": "tless",
+    "public_scores": {
+      "AR": 0.896,
+      "AR_MSPD": 0.968,
+      "AR_MSSD": 0.951,
+      "AR_VSD": 0.769,
+      "average_time_per_image": 181.005
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "7d5cc96d828d313f5c9e3527717ede5251496238b7fc949536543b4abe0c27ef"
+  },
+  {
+    "method": 2116,
+    "submission": 57628,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57628/",
+    "csv_sha256": "32d86b1dcae0121a6f90442d5933a94eeff70e8aaea742de2105cdf56f0c5929",
+    "config": "Classic-Multi-Multi2D-RGBD",
+    "task": "Localization",
+    "dataset": "tudl",
+    "public_scores": {
+      "AR": 0.965,
+      "AR_MSPD": 0.992,
+      "AR_MSSD": 0.992,
+      "AR_VSD": 0.911,
+      "average_time_per_image": 77.559
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "94bbef7fbb4eb51ddda121223c0d26445971f3ffd550e7281aa3d1342a2e6e81"
+  },
+  {
+    "method": 2116,
+    "submission": 57629,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57629/",
+    "csv_sha256": "740e2f0a20c91bddbdb0cc24804f0f3fcf9a04d1e7630721c38fa15529f000eb",
+    "config": "Classic-Multi-Multi2D-RGBD",
+    "task": "Localization",
+    "dataset": "ycbv",
+    "public_scores": {
+      "AR": 0.959,
+      "AR_MSPD": 0.964,
+      "AR_MSSD": 0.98,
+      "AR_VSD": 0.934,
+      "average_time_per_image": 143.024
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "1975fdd6979ec04ffa160b8824c7d1998d02cee4d1a4392e2cb4645169c29e74"
+  },
+  {
+    "method": 2119,
+    "submission": 57633,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57633/",
+    "csv_sha256": "9e971d952fb6b882d151b0f8c20e0317bf0f21818d94bd843fbd589c976aa8e6",
+    "config": "Classic-Single-Multi2D-RGB",
+    "task": "Detection",
+    "dataset": "lmo",
+    "public_scores": {
+      "AP": 0.689,
+      "AP_25": 0.596,
+      "AP_25_mm": 0.135,
+      "AP_MSPD": 0.783,
+      "AP_MSSD": 0.596,
+      "AP_MSSD_mm": 0.135,
+      "average_time_per_image": 65.512
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "1b003c8b6a69b0565cf6e2fa0e5a63de5dd07ca0f0351b8f2e975d07d0eba9f6"
+  },
+  {
+    "method": 2119,
+    "submission": 57634,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57634/",
+    "csv_sha256": "6e2cf11401bade4a96a48fd64434ea8d8c6be37b0f5a22ff3e8c3a58abb4813a",
+    "config": "Classic-Single-Multi2D-RGB",
+    "task": "Detection",
+    "dataset": "tless",
+    "public_scores": {
+      "AP": 0.82,
+      "AP_25": 0.745,
+      "AP_25_mm": 0.515,
+      "AP_MSPD": 0.894,
+      "AP_MSSD": 0.745,
+      "AP_MSSD_mm": 0.515,
+      "average_time_per_image": 119.837
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "7aca6c839b1bb0112a00af1a3979991ec63d37510b972151d0b68ec9fb8ce97a"
+  },
+  {
+    "method": 2119,
+    "submission": 57635,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57635/",
+    "csv_sha256": "d0e0e3ee243333e53c1679d2d75f1252923bd033dd672732f3508d73e891b6f3",
+    "config": "Classic-Single-Multi2D-RGB",
+    "task": "Detection",
+    "dataset": "tudl",
+    "public_scores": {
+      "AP": 0.803,
+      "AP_25": 0.712,
+      "AP_25_mm": 0.035,
+      "AP_MSPD": 0.894,
+      "AP_MSSD": 0.712,
+      "AP_MSSD_mm": 0.035,
+      "average_time_per_image": 51.167
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "ff1717ba76e4dc224eb6d479c023673742cedeba65bb92b72ca5dbed2bdbb1ce"
+  },
+  {
+    "method": 2119,
+    "submission": 57636,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57636/",
+    "csv_sha256": "6f4ee1933d90d72985eb268965ad34d3d1d0843aa92baadeccb3d098ac787d47",
+    "config": "Classic-Single-Multi2D-RGB",
+    "task": "Detection",
+    "dataset": "icbin",
+    "public_scores": {
+      "AP": 0.517,
+      "AP_25": 0.478,
+      "AP_25_mm": 0.086,
+      "AP_MSPD": 0.557,
+      "AP_MSSD": 0.478,
+      "AP_MSSD_mm": 0.086,
+      "average_time_per_image": 113.804
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "799cc03addf5299009ad39dc3aa02e1dbbcd4c1e066fbcbf6626fa81c87635a1"
+  },
+  {
+    "method": 2119,
+    "submission": 57637,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57637/",
+    "csv_sha256": "d8eb9aa0078e671dc9bc04660893d6e38d11b3e718212550d7ca866ccd6247ca",
+    "config": "Classic-Single-Multi2D-RGB",
+    "task": "Detection",
+    "dataset": "ycbv",
+    "public_scores": {
+      "AP": 0.801,
+      "AP_25": 0.776,
+      "AP_25_mm": 0.308,
+      "AP_MSPD": 0.826,
+      "AP_MSSD": 0.776,
+      "AP_MSSD_mm": 0.308,
+      "average_time_per_image": 87.658
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "3470fefafcc0f01e552a7997dd549559d93898b3840a51f8fc4749aade46180b"
+  },
+  {
+    "method": 2119,
+    "submission": 57638,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57638/",
+    "csv_sha256": "a3a200e25120c861f50f0edc755c27697280e1e2d871e2db04855fa320c7f548",
+    "config": "Classic-Single-Multi2D-RGB",
+    "task": "Detection",
+    "dataset": "hb",
+    "public_scores": {
+      "AP": 0.813,
+      "AP_25": 0.751,
+      "AP_25_mm": 0.24,
+      "AP_MSPD": 0.875,
+      "AP_MSSD": 0.751,
+      "AP_MSSD_mm": 0.24,
+      "average_time_per_image": 137.673
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "33aefc85fbb256d3d68de2e9db462d55a286ebc7233638167bb188651f573d8a"
+  },
+  {
+    "method": 2119,
+    "submission": 57639,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57639/",
+    "csv_sha256": "5b68b4cbdce2d2fb92c2e035352d6efc9d5fccb91d1ca78171462e276a6bf4fe",
+    "config": "Classic-Single-Multi2D-RGB",
+    "task": "Detection",
+    "dataset": "itodd",
+    "public_scores": {
+      "AP": 0.617,
+      "AP_25": 0.517,
+      "AP_25_mm": 0.26,
+      "AP_MSPD": 0.717,
+      "AP_MSSD": 0.517,
+      "AP_MSSD_mm": 0.26,
+      "average_time_per_image": 93.205
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "e162a9784af3c45f55c6ab1357e894a1b94f482e85c0e56f9a238cad146e313b"
+  },
+  {
+    "method": 2119,
+    "submission": 57640,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57640/",
+    "csv_sha256": "1edee677e432f2a5c13063170dedca237a6291bec0e73def3737609c6c0651e6",
+    "config": "Classic-Single-Multi2D-RGB",
+    "task": "Localization",
+    "dataset": "lmo",
+    "public_scores": {
+      "AR": 0.659,
+      "AR_MSPD": 0.821,
+      "AR_MSSD": 0.65,
+      "AR_VSD": 0.508,
+      "average_time_per_image": 65.513
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "09584b45f2e0194c8c869e972e8687f29c294ebf9f7c4b5a369fec0146f160bd"
+  },
+  {
+    "method": 2119,
+    "submission": 57641,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57641/",
+    "csv_sha256": "e75d91674d21304541da9b1796d62a9bdc541aaa512640884d8171e6ea151d25",
+    "config": "Classic-Single-Multi2D-RGB",
+    "task": "Localization",
+    "dataset": "tless",
+    "public_scores": {
+      "AR": 0.794,
+      "AR_MSPD": 0.916,
+      "AR_MSSD": 0.747,
+      "AR_VSD": 0.721,
+      "average_time_per_image": 119.839
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "006ff3c487022083f50655c4e98f4d81e515d5048388f3c539c16f55246774f6"
+  },
+  {
+    "method": 2119,
+    "submission": 57642,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57642/",
+    "csv_sha256": "89e753e3f3b349d447eb3ac53dc6714ab180248e3f903baf41fdc44defb494c3",
+    "config": "Classic-Single-Multi2D-RGB",
+    "task": "Localization",
+    "dataset": "tudl",
+    "public_scores": {
+      "AR": 0.771,
+      "AR_MSPD": 0.91,
+      "AR_MSSD": 0.765,
+      "AR_VSD": 0.64,
+      "average_time_per_image": 51.168
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "1be983a0cd36f86e365f0ac7e28211c0314f5060c06dc1889575f608a0dad8a6"
+  },
+  {
+    "method": 2119,
+    "submission": 57643,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57643/",
+    "csv_sha256": "12013f39304fb578a504bd0ab17e1f4ca3323ff92e57c8bf2ffab0e545cc5d8a",
+    "config": "Classic-Single-Multi2D-RGB",
+    "task": "Localization",
+    "dataset": "icbin",
+    "public_scores": {
+      "AR": 0.526,
+      "AR_MSPD": 0.59,
+      "AR_MSSD": 0.51,
+      "AR_VSD": 0.477,
+      "average_time_per_image": 113.806
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "06945eb0b071d0e3092b81ecd614810019256c03a43fb2d35398b137abc2ae9e"
+  },
+  {
+    "method": 2119,
+    "submission": 57644,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57644/",
+    "csv_sha256": "6fb389e3fb1e5068ff6858d4d77a5f536e215dd6ad9996f6584ad0fc3fc1416b",
+    "config": "Classic-Single-Multi2D-RGB",
+    "task": "Localization",
+    "dataset": "ycbv",
+    "public_scores": {
+      "AR": 0.8,
+      "AR_MSPD": 0.831,
+      "AR_MSSD": 0.815,
+      "AR_VSD": 0.753,
+      "average_time_per_image": 87.66
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "538fa489707e5b33ab50d7a0ee95b22c04ebc778a1c6461231f73b0bc089bd09"
+  },
+  {
+    "method": 2119,
+    "submission": 57645,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57645/",
+    "csv_sha256": "ad55cb8b2c37317890422964fee586c249b47d3a8a9dfb7c1e306a0de4053de5",
+    "config": "Classic-Single-Multi2D-RGB",
+    "task": "Localization",
+    "dataset": "hb",
+    "public_scores": {
+      "AR": 0.838,
+      "AR_MSPD": 0.922,
+      "AR_MSSD": 0.811,
+      "AR_VSD": 0.782,
+      "average_time_per_image": 137.675
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "40d474da14ec0f864bca54fea28eb002fb4decb11f677bfbb197f2433228ec2b"
+  },
+  {
+    "method": 2119,
+    "submission": 57646,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57646/",
+    "csv_sha256": "6cfaa1bb56c2454d164974056ea5db15793e042b7fb39e6215c18ea9dffdbdf7",
+    "config": "Classic-Single-Multi2D-RGB",
+    "task": "Localization",
+    "dataset": "itodd",
+    "public_scores": {
+      "AR": 0.587,
+      "AR_MSPD": 0.751,
+      "AR_MSSD": 0.525,
+      "AR_VSD": 0.485,
+      "average_time_per_image": 93.207
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "3c19d7982c460a43e65ac220bf62ca5b20a58e8aed35b23e0c7cf63219fe328a"
+  },
+  {
+    "method": 2121,
+    "submission": 57685,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57685/",
+    "csv_sha256": "957e54157ac92e5556681071547567bc238f41579870f2fb2eb6489d132621a1",
+    "config": "Classic-Multi-Default-RGBD",
+    "task": "Detection",
+    "dataset": "lmo",
+    "public_scores": {
+      "AP": 0.841,
+      "AP_25": 0.825,
+      "AP_25_mm": 0.395,
+      "AP_MSPD": 0.858,
+      "AP_MSSD": 0.825,
+      "AP_MSSD_mm": 0.395,
+      "average_time_per_image": 71.049
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "4574c733defc718d0d61a4e77c0911c27c152e278f3be6baf0a7dd3ab7a5da72"
+  },
+  {
+    "method": 2121,
+    "submission": 57686,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57686/",
+    "csv_sha256": "ab5078e14e758f40d0e14ac6a1a11d1dfc9a9a860d502890a8a68c22880f60c1",
+    "config": "Classic-Multi-Default-RGBD",
+    "task": "Detection",
+    "dataset": "tless",
+    "public_scores": {
+      "AP": 0.91,
+      "AP_25": 0.909,
+      "AP_25_mm": 0.774,
+      "AP_MSPD": 0.91,
+      "AP_MSSD": 0.909,
+      "AP_MSSD_mm": 0.774,
+      "average_time_per_image": 69.554
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "8ad897e78c20394408c57cf39d3170e39261aec0b96d9309a2d5d4e924deba03"
+  },
+  {
+    "method": 2121,
+    "submission": 57687,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57687/",
+    "csv_sha256": "9808c4fa2355260a345a05767901b6b930868f9c50d2bb5e073e98d71627e4f1",
+    "config": "Classic-Multi-Default-RGBD",
+    "task": "Detection",
+    "dataset": "tudl",
+    "public_scores": {
+      "AP": 0.948,
+      "AP_25": 0.947,
+      "AP_25_mm": 0.566,
+      "AP_MSPD": 0.949,
+      "AP_MSSD": 0.947,
+      "AP_MSSD_mm": 0.566,
+      "average_time_per_image": 29.072
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "e015f7b6aed91edf1aab69eebc9f5e3de69a5f2700130a730ed41adbe0234f42"
+  },
+  {
+    "method": 2121,
+    "submission": 57689,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57689/",
+    "csv_sha256": "1079b268b52139ee603232206012146e6d7ef8728a1ba9d029062012b2b4af32",
+    "config": "Classic-Multi-Default-RGBD",
+    "task": "Detection",
+    "dataset": "icbin",
+    "public_scores": {
+      "AP": 0.803,
+      "AP_25": 0.814,
+      "AP_25_mm": 0.385,
+      "AP_MSPD": 0.792,
+      "AP_MSSD": 0.814,
+      "AP_MSSD_mm": 0.385,
+      "average_time_per_image": 45.027
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "c8a50f40c118b0ed2b0ca86a55deb94ce336e729d242e5fe05722339b8665d45"
+  },
+  {
+    "method": 2121,
+    "submission": 57690,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57690/",
+    "csv_sha256": "85243dfaa78d8820464b7bdd7556f034debcd6280848ec0807275ce6ed6abc0e",
+    "config": "Classic-Multi-Default-RGBD",
+    "task": "Detection",
+    "dataset": "ycbv",
+    "public_scores": {
+      "AP": 0.972,
+      "AP_25": 0.982,
+      "AP_25_mm": 0.834,
+      "AP_MSPD": 0.963,
+      "AP_MSSD": 0.982,
+      "AP_MSSD_mm": 0.834,
+      "average_time_per_image": 46.352
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "111decb7a1d1c73e26e9afccb7150c56e0b4bf07d1482a1ac2e3ec75a46f88da"
+  },
+  {
+    "method": 2121,
+    "submission": 57691,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57691/",
+    "csv_sha256": "535e49427bb79000164553a440d3c62b8f1a1c99268e548cb7979cbb9f143f76",
+    "config": "Classic-Multi-Default-RGBD",
+    "task": "Detection",
+    "dataset": "hb",
+    "public_scores": {
+      "AP": 0.973,
+      "AP_25": 0.973,
+      "AP_25_mm": 0.735,
+      "AP_MSPD": 0.974,
+      "AP_MSSD": 0.973,
+      "AP_MSSD_mm": 0.735,
+      "average_time_per_image": 59.591
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "e2d91e325cac9cf5cc5e8d745940234c3fb4d9f4cc06f2c926538a522caace43"
+  },
+  {
+    "method": 2121,
+    "submission": 57692,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57692/",
+    "csv_sha256": "86016c4039d3c9ce852ce3b4546791673780a834864a1ba51d5d44a63ec72683",
+    "config": "Classic-Multi-Default-RGBD",
+    "task": "Detection",
+    "dataset": "itodd",
+    "public_scores": {
+      "AP": 0.75,
+      "AP_25": 0.758,
+      "AP_25_mm": 0.702,
+      "AP_MSPD": 0.743,
+      "AP_MSSD": 0.758,
+      "AP_MSSD_mm": 0.702,
+      "average_time_per_image": 21.962
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "1f5c354aa49c6d2042c02dd5dd11a31bb916909c0cf6ca826eedb602f6473ec5"
+  },
+  {
+    "method": 2121,
+    "submission": 57693,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57693/",
+    "csv_sha256": "c21b271ac3de46c01c8ca0e3b0b4df47dbc5fd978fc9dff5e90bdb97a75dc277",
+    "config": "Classic-Multi-Default-RGBD",
+    "task": "Localization",
+    "dataset": "lmo",
+    "public_scores": {
+      "AR": 0.798,
+      "AR_MSPD": 0.896,
+      "AR_MSSD": 0.866,
+      "AR_VSD": 0.63,
+      "average_time_per_image": 71.816
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "d1e2cc34609ca75970109bc06056b39010188972460552ae93499b3c659a6eaa"
+  },
+  {
+    "method": 2121,
+    "submission": 57694,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57694/",
+    "csv_sha256": "9844caad08c55a419420ce285f42c08a0e5d9ac594b86537ae9e00080fb9f6ce",
+    "config": "Classic-Multi-Default-RGBD",
+    "task": "Localization",
+    "dataset": "tless",
+    "public_scores": {
+      "AR": 0.867,
+      "AR_MSPD": 0.937,
+      "AR_MSSD": 0.925,
+      "AR_VSD": 0.737,
+      "average_time_per_image": 71.532
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "6bee16c9e4f437f471d84a6c1f6e9d081e40eb90ce5fcd60a97e3f5cb018296f"
+  },
+  {
+    "method": 2121,
+    "submission": 57695,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57695/",
+    "csv_sha256": "54175b72c813a4d3026862af1fc2a3dcf00d007579901af5a36dbdde24e8d9d7",
+    "config": "Classic-Multi-Default-RGBD",
+    "task": "Localization",
+    "dataset": "tudl",
+    "public_scores": {
+      "AR": 0.924,
+      "AR_MSPD": 0.952,
+      "AR_MSSD": 0.952,
+      "AR_VSD": 0.867,
+      "average_time_per_image": 29.121
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "ce26ac684d269eb089423f08e2496565b61e473bfe817d1004434a506bccaef3"
+  },
+  {
+    "method": 2121,
+    "submission": 57696,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57696/",
+    "csv_sha256": "2b51500b0a2da0c18f0d7b668c7e73b49369aec80f0475398d0a275bfe7ef875",
+    "config": "Classic-Multi-Default-RGBD",
+    "task": "Localization",
+    "dataset": "icbin",
+    "public_scores": {
+      "AR": 0.792,
+      "AR_MSPD": 0.832,
+      "AR_MSSD": 0.832,
+      "AR_VSD": 0.71,
+      "average_time_per_image": 46.967
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "8b2bed6ff84ad421a2bea15810fdb1a119706361e227a73df0c1a4ffc859d079"
+  },
+  {
+    "method": 2121,
+    "submission": 57698,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57698/",
+    "csv_sha256": "1f02dc7e3bb0274180805b26bac7e37d7bb66e03f318f53e5733d15e74a1e984",
+    "config": "Classic-Multi-Default-RGBD",
+    "task": "Localization",
+    "dataset": "ycbv",
+    "public_scores": {
+      "AR": 0.958,
+      "AR_MSPD": 0.963,
+      "AR_MSSD": 0.979,
+      "AR_VSD": 0.933,
+      "average_time_per_image": 46.629
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "3dcebfdd57e9bb25626cd0f0427adb7afe715ff51521b6defa66455d4be5d108"
+  },
+  {
+    "method": 2121,
+    "submission": 57699,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57699/",
+    "csv_sha256": "00e278aa8223b95dd6c9cfefeeab5f0be2da9124dce3d05c5b3623a6dc2ffa37",
+    "config": "Classic-Multi-Default-RGBD",
+    "task": "Localization",
+    "dataset": "hb",
+    "public_scores": {
+      "AR": 0.97,
+      "AR_MSPD": 0.992,
+      "AR_MSSD": 0.991,
+      "AR_VSD": 0.928,
+      "average_time_per_image": 60.519
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "8e861d89b45e3f4195d9302827f08bcfcc25918502e14485c55014c1906bc5a3"
+  },
+  {
+    "method": 2121,
+    "submission": 57700,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57700/",
+    "csv_sha256": "9d17b0ba7388008d08d809bd350195c98650854c350da40e9890c4bde89ece6b",
+    "config": "Classic-Multi-Default-RGBD",
+    "task": "Localization",
+    "dataset": "itodd",
+    "public_scores": {
+      "AR": 0.748,
+      "AR_MSPD": 0.787,
+      "AR_MSSD": 0.782,
+      "AR_VSD": 0.675,
+      "average_time_per_image": 22.837
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "d3ff4ad6dbb916e06eb76a5a4c0d25f6e3f8694aa5f4634e1116166d5dc7735f"
+  },
+  {
+    "method": 2122,
+    "submission": 57701,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57701/",
+    "csv_sha256": "0188b9b218788c336db65cd3facc3cda417d6db81487e61cc536aafd1707aa3d",
+    "config": "Classic-Multi-Default-RGB",
+    "task": "Detection",
+    "dataset": "lmo",
+    "public_scores": {
+      "AP": 0.719,
+      "AP_25": 0.649,
+      "AP_25_mm": 0.151,
+      "AP_MSPD": 0.788,
+      "AP_MSSD": 0.649,
+      "AP_MSSD_mm": 0.151,
+      "average_time_per_image": 53.797
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "0076d4bb37d1bc50b1ca8bcac5e5cbdf4cc52d613fd86f71f6d92102fc129147"
+  },
+  {
+    "method": 2122,
+    "submission": 57702,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57702/",
+    "csv_sha256": "23e08df0fa94962e87151549d55e11778f38c2c1beaf99ca6611d21ed7481716",
+    "config": "Classic-Multi-Default-RGB",
+    "task": "Detection",
+    "dataset": "tless",
+    "public_scores": {
+      "AP": 0.864,
+      "AP_25": 0.841,
+      "AP_25_mm": 0.721,
+      "AP_MSPD": 0.887,
+      "AP_MSSD": 0.841,
+      "AP_MSSD_mm": 0.721,
+      "average_time_per_image": 48.001
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "c90541ba707cd5ec0789859c1acf42c83b5b9029cf25e5a16a6311aa8e559621"
+  },
+  {
+    "method": 2122,
+    "submission": 57703,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57703/",
+    "csv_sha256": "285a5ae182b4e4562a9167d376ff78a0c7dc0cca58cbac67845265548f662edb",
+    "config": "Classic-Multi-Default-RGB",
+    "task": "Detection",
+    "dataset": "tudl",
+    "public_scores": {
+      "AP": 0.723,
+      "AP_25": 0.637,
+      "AP_25_mm": 0.023,
+      "AP_MSPD": 0.808,
+      "AP_MSSD": 0.637,
+      "AP_MSSD_mm": 0.023,
+      "average_time_per_image": 20.539
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "59184535cdf1bca4df6d6897a031a827c7fe708a06f787cd24f1979ec3df8471"
+  },
+  {
+    "method": 2122,
+    "submission": 57704,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57704/",
+    "csv_sha256": "3bd6083cf9a96aaf79124eaa0ac8b655b54ae7b13cdc828afab1dc4483ff99d7",
+    "config": "Classic-Multi-Default-RGB",
+    "task": "Detection",
+    "dataset": "icbin",
+    "public_scores": {
+      "AP": 0.542,
+      "AP_25": 0.536,
+      "AP_25_mm": 0.191,
+      "AP_MSPD": 0.547,
+      "AP_MSSD": 0.536,
+      "AP_MSSD_mm": 0.191,
+      "average_time_per_image": 36.256
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "5e3dc71b87574ebe9066acb2a3a9fb41adc6dec7ca57b9b20ef958e2d85e6a3e"
+  },
+  {
+    "method": 2122,
+    "submission": 57705,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57705/",
+    "csv_sha256": "7a1c211ba5db231123428c88dc6480e5916e07b16d15c129d7741f696d66f46f",
+    "config": "Classic-Multi-Default-RGB",
+    "task": "Detection",
+    "dataset": "ycbv",
+    "public_scores": {
+      "AP": 0.811,
+      "AP_25": 0.802,
+      "AP_25_mm": 0.358,
+      "AP_MSPD": 0.82,
+      "AP_MSSD": 0.802,
+      "AP_MSSD_mm": 0.358,
+      "average_time_per_image": 35.223
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "915ee084853334b54c58e9b752d808e7b4c4fe13c59a2496134e729a0d766ddc"
+  },
+  {
+    "method": 2122,
+    "submission": 57706,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57706/",
+    "csv_sha256": "0df35268fc6f4ae3df9cc81ae19d1fd13bae46387e110fbc1a5c787bdf7c90d2",
+    "config": "Classic-Multi-Default-RGB",
+    "task": "Detection",
+    "dataset": "hb",
+    "public_scores": {
+      "AP": 0.917,
+      "AP_25": 0.877,
+      "AP_25_mm": 0.421,
+      "AP_MSPD": 0.956,
+      "AP_MSSD": 0.877,
+      "AP_MSSD_mm": 0.421,
+      "average_time_per_image": 40.461
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "791e4a74cff976d96ae09e8bb1f9250514e93e6d9fafc00fd49ddf1e5d5c3bb5"
+  },
+  {
+    "method": 2122,
+    "submission": 57707,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57707/",
+    "csv_sha256": "bc5fc3272a5d7f50125925f5da0133d0c82029a5c946a4cd097ada66c7fa4661",
+    "config": "Classic-Multi-Default-RGB",
+    "task": "Detection",
+    "dataset": "itodd",
+    "public_scores": {
+      "AP": 0.481,
+      "AP_25": 0.399,
+      "AP_25_mm": 0.198,
+      "AP_MSPD": 0.563,
+      "AP_MSSD": 0.399,
+      "AP_MSSD_mm": 0.198,
+      "average_time_per_image": 14.363
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "9b68816d4ba60664e2ce92b664c6f54c276f6c23f3abc57c7a87b330f822c322"
+  },
+  {
+    "method": 2122,
+    "submission": 57708,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57708/",
+    "csv_sha256": "1e035d2f3d057a8d8c42ad153200cdcc42b99bc007c653625b7573d62d929a4a",
+    "config": "Classic-Multi-Default-RGB",
+    "task": "Localization",
+    "dataset": "lmo",
+    "public_scores": {
+      "AR": 0.675,
+      "AR_MSPD": 0.826,
+      "AR_MSSD": 0.698,
+      "AR_VSD": 0.502,
+      "average_time_per_image": 55.055
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "7be33b50599fde3df01e8855b1c371c73c77e82e0f28750051090ee019e11e18"
+  },
+  {
+    "method": 2122,
+    "submission": 57709,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57709/",
+    "csv_sha256": "999cecb96c9c4e37064cb6fe684c83a253b8b95551aa724d0f11a6a9deda564e",
+    "config": "Classic-Multi-Default-RGB",
+    "task": "Localization",
+    "dataset": "tless",
+    "public_scores": {
+      "AR": 0.825,
+      "AR_MSPD": 0.879,
+      "AR_MSSD": 0.815,
+      "AR_VSD": 0.782,
+      "average_time_per_image": 50.445
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "2955bfadce0b73f29de35624209608932535e1cb8f026eb2bad21881b6e4f12c"
+  },
+  {
+    "method": 2122,
+    "submission": 57711,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57711/",
+    "csv_sha256": "831c1975c4dfa8f04e4035836810dade95774ce04079d46f372bb66933be3194",
+    "config": "Classic-Multi-Default-RGB",
+    "task": "Localization",
+    "dataset": "tudl",
+    "public_scores": {
+      "AR": 0.695,
+      "AR_MSPD": 0.825,
+      "AR_MSSD": 0.686,
+      "AR_VSD": 0.573,
+      "average_time_per_image": 20.624
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "8aae4abb528c745df93de5ba33ff15a89d390cbe19b81840755a248d570ee072"
+  },
+  {
+    "method": 2122,
+    "submission": 57712,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57712/",
+    "csv_sha256": "56a4d36fa23cab3bc521a368fea7d1ed3c03a81baccb888c9d5176ef0a4c4fa3",
+    "config": "Classic-Multi-Default-RGB",
+    "task": "Localization",
+    "dataset": "icbin",
+    "public_scores": {
+      "AR": 0.633,
+      "AR_MSPD": 0.673,
+      "AR_MSSD": 0.658,
+      "AR_VSD": 0.567,
+      "average_time_per_image": 39.769
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "b06a3e91030d5d4d3f51aaaffda431cd538ed5a2be87ca9b06292cde786edb7f"
+  },
+  {
+    "method": 2122,
+    "submission": 57713,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57713/",
+    "csv_sha256": "8d690acc5bd9b147041a5a556da64b3873d85d44331252eee2e661a489531576",
+    "config": "Classic-Multi-Default-RGB",
+    "task": "Localization",
+    "dataset": "ycbv",
+    "public_scores": {
+      "AR": 0.822,
+      "AR_MSPD": 0.843,
+      "AR_MSSD": 0.846,
+      "AR_VSD": 0.776,
+      "average_time_per_image": 35.681
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "1b43a88fc7f4d071c66865aae011655d08b581f9fc41aaf20595ecead05c07f3"
+  },
+  {
+    "method": 2122,
+    "submission": 57714,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57714/",
+    "csv_sha256": "583e6d6c5ccee37d66314d45ee09f1329f4ec1194f7d38b6b555c52513f21d85",
+    "config": "Classic-Multi-Default-RGB",
+    "task": "Localization",
+    "dataset": "hb",
+    "public_scores": {
+      "AR": 0.92,
+      "AR_MSPD": 0.974,
+      "AR_MSSD": 0.906,
+      "AR_VSD": 0.881,
+      "average_time_per_image": 41.78
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "81d9dc84a773fe124eea48b53b2d7b693c920a77f61d0328691ac47d1f268d31"
+  },
+  {
+    "method": 2122,
+    "submission": 57715,
+    "owner": "zhaoshouzhi2004",
+    "url": "https://bop.felk.cvut.cz/sub_info/57715/",
+    "csv_sha256": "11dde5fab8b77a523c2736a350a9da60dbda2cb1694949c7dd1a341e65dcae7e",
+    "config": "Classic-Multi-Default-RGB",
+    "task": "Localization",
+    "dataset": "itodd",
+    "public_scores": {
+      "AR": 0.499,
+      "AR_MSPD": 0.641,
+      "AR_MSSD": 0.446,
+      "AR_VSD": 0.41,
+      "average_time_per_image": 15.299
+    },
+    "verified_date": "2026-12-26",
+    "pose_sha256": "1e3044fa5c94fc0051b61a2115d0344336e9adc7b0a726d526abaf29ec96ff9b"
+  }
+]

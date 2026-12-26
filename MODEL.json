@@ -1,0 +1,13 @@
+{
+  "bytes": 3414784158,
+  "filename": "model.pt",
+  "nonpersistent_buffers": 4,
+  "parameter_tensors": 1654,
+  "parameters": 853505529,
+  "parameters_sha256": "5e33269a6963edec1d9e979a23651537ec57a88653ccda50bd91ed6a21ac9661",
+  "persistent_buffers": 25,
+  "sha256": "02fdd1f4e7f419734093d7f409f75228f8937121d93f298f4231a68fcb60877a",
+  "slots": 128,
+  "state_sha256": "00479caf95dd4864e5ce480a0fc5f68b4a15de5d45b4042069285944f6fd219a",
+  "vision_sha": "8aa4cbddda325040fc78db2c272754af6ebe8ff2c55f6ec4f1964d8890f66035"
+}

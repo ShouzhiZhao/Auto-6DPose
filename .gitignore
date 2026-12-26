@@ -1,0 +1,49 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.safetensors
+.cache/
+demo/
+out/
+
+# Local research, review and tests
+/paper/
+/audit/
+/tests/
+
+# OS, editor and Python environment files
+.DS_Store
+.idea/
+.vscode/
+.venv/
+.env
+.env.local
+.pytest_cache/
+.ruff_cache/
+
+# Inference examples and local predictions
+/scene-demo/
+/pose-parts/
+/fast-parts/
+/poses.json
+/poses-*.json
+/fast.json
+/fast-*.json
+/scene-check.json
+/*.jsonl
+
+# BOP datasets, caches and generated evaluation outputs
+/datasets/
+/bop-inputs/
+/bop-cache/
+/cache/
+/published/
+/lmo-run/
+/unified-run/
+/smoke/
+/classic/
+/industrial/
+/observations/
+/recovered-lmo/
+/results/
+/frames.json
