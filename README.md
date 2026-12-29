@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="Auto-6DPose.pdf"><img src="assets/paper-link.svg" width="88" alt="Read the paper (PDF)"></a>
+  <a href="https://arxiv.org/abs/2612.43193"><img src="assets/paper-link.svg" width="88" alt="Read the paper on arXiv"></a>
   <a href="https://huggingface.co/zhaoshouzhi/Auto-6DPose"><img src="assets/weights-link.svg" width="101" alt="Model weights on Hugging Face"></a>
   <a href="#architecture"><img src="assets/architecture-link.svg" width="126" alt="Architecture"></a>
   <a href="#bop-results"><img src="assets/results-link.svg" width="120" alt="BOP results"></a>
@@ -230,10 +230,13 @@ For RGB-D, add `depth` and `depth_scale` to the view. For a calibrated rig, incl
 
 ```bibtex
 @misc{zhao2026auto6dpose,
-  title  = {{Auto-6DPose}: Zero-Shot Object Pose Estimation across Views and Modalities},
-  author = {Zhao, Shouzhi and Wang, Cong and Fan, Haoqiang},
-  year   = {2026},
-  url    = {https://github.com/ShouzhiZhao/Auto-6DPose/blob/main/Auto-6DPose.pdf}
+  title         = {{Auto-6DPose}: Zero-Shot Object Pose Estimation across Views and Modalities},
+  author        = {Zhao, Shouzhi and Wang, Cong and Fan, Haoqiang},
+  year          = {2026},
+  eprint        = {2612.43193},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.43193}
 }
 ```
 
@@ -246,7 +249,7 @@ This repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICE
 The banner uses [LINEMOD](https://bop.felk.cvut.cz/datasets/) data from Hinterstoisser et al., ACCV 2012. The model uses Meta’s DINOv3.
 
 <p align="center">
-  <a href="Auto-6DPose.pdf">Paper</a> &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2612.43193">Paper</a> &nbsp;·&nbsp;
   <a href="#capabilities">Capabilities</a> &nbsp;·&nbsp;
   <a href="#architecture">Architecture</a> &nbsp;·&nbsp;
   <a href="#bop-results">BOP</a> &nbsp;·&nbsp;
