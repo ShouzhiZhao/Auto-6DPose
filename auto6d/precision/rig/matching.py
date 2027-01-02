@@ -18,7 +18,7 @@ import numpy as np
 from scipy.optimize import linear_sum_assignment
 from scipy.spatial.distance import pdist
 
-from auto6d.association import Group, _Geometry, _Mask, _duplicate
+from auto6d.association import Group, _Geometry, _Mask, _depth_anchor, _duplicate
 
 
 def _measurement(view, mask, inv):
@@ -45,30 +45,25 @@ def _measurement(view, mask, inv):
     hull = cv2.convexHull(np.concatenate(contours)).reshape(-1, 2)
     span = float(pdist(hull @ inv[:2, :2].T).max()) if len(hull) > 1 else 0.0
     span += np.linalg.norm(inv[:2, :2], ord="fro") / np.sqrt(2)
-    z = mad = weight = 0.0
-    if view.depth is not None:
-        obs = view.depth[region][crop != 0]
-        obs = obs[(obs > 20) & (obs < 65535) & np.isfinite(obs)]
-        if len(obs) >= max(8, 0.01 * area):
-            z = float(np.median(obs))
-            mad = float(np.median(np.abs(obs - z)))
-            weight = min(1.0, len(obs) / (0.25 * area))
-    return T, directions, span, z, mad, weight, (x, y, x + w, y + h), crop, area
+    depth = None if view.depth is None else view.depth[region]
+    return T, directions, span, depth, (x, y, x + w, y + h), crop, area
 
 
 def _describe(view, det, key, diameter, inv, cache):
     identity = id(det.mask)
     if identity not in cache:
         cache[identity] = _measurement(view, np.asarray(det.mask), inv)
-    T, rays, span, z, mad, w, rect, bitmap, area = cache[identity]
+    T, rays, span, depth, rect, bitmap, area = cache[identity]
+    # Scale and reliability depend on the candidate CAD diameter.
+    anchor, weight = _depth_anchor(depth, bitmap, area, rect[:2], inv, T, diameter, span)
     return _Mask(
         key,
         T[:3, 3] / diameter,
         T[:3, 2],
         rays,
         span,
-        z / diameter,
-        w / (1.0 + (mad / (0.24 * diameter)) ** 2),
+        anchor,
+        weight,
         float(np.clip(det.score, 0.0, 1.0)),
         rect,
         bitmap,
@@ -89,25 +84,11 @@ def _pairs(g, left, right):
     """Stereo hypotheses in units of CAD diameter. Reserve both endpoints."""
     a, b = left[:, None], right[None, :]
     u, v = g.ray[a], g.ray[b]
-    base = g.origin[b] - g.origin[a]
     dot = (u * v).sum(-1)
-    det = np.maximum(1.0 - dot * dot, 0.0)
-    ranged = np.maximum(g.depth[a], g.depth[b]) >= 0.35
-    weak = (det < 4e-5) | (np.linalg.norm(base, axis=-1) < 1e-5) | (ranged & (det < 0.001))
-    du = (base * u).sum(-1)
-    dv = (base * v).sum(-1)
-    t = (du - dot * dv) / np.where(weak, 1.0, det)
-    h = t * dot - dv
-    p = 0.5 * (g.origin[a] + g.origin[b] + t[..., None] * u + h[..., None] * v)
-    if weak.any():
-        obs = np.where(g.depth[a] >= g.depth[b], a, b)
-        r = g.ray[obs]
-        z = (g.z[obs] + 0.13) / (r * g.axis[obs]).sum(-1)
-        p = np.where(weak[..., None], g.origin[obs] + z[..., None] * r, p)
+    p = g.pair_centers(left, right)
     # A high detection score cannot make a geometrically bad link plausible.
     qa, qb = g.evidence(p, a), g.evidence(p, b)
     score = np.sqrt(qa * qb)
-    score[weak & ~ranged] = 0
     # Occlusion changes visible size. Keep this a soft penalty and relax it
     # further for different viewing directions.
     za = ((p - g.origin[a]) * g.axis[a]).sum(-1)
@@ -125,7 +106,7 @@ def _pairs(g, left, right):
 def _seeds(g, cameras):
     """Two-way assignment on every pair, including pairs without camera 0.
 
-    Additional cameras vote for triangulated locations before assignment. A
+    Additional cameras vote for candidate centers before assignment. A
     chain of pair matches alone never authorizes a merged track.
     """
     selected = set()
@@ -162,27 +143,12 @@ def _seeds(g, cameras):
 
 
 def _fit(g, ids):
-    """Batch least squares in reference coordinates with per-view visibility checks."""
-    o, P = g.origin[ids], g.projector[ids]
-    H = P.sum(1)
-    b = (P @ o[..., None]).sum(1)[..., 0]
-    parallax = np.linalg.eigvalsh(H)[:, 0] / ids.shape[1]
-    flat = np.linalg.norm(o - o[:, 0:1], axis=-1).max(1) < 1e-5
-    weak = (parallax < 2.5e-4) | flat
-    has_z = g.depth[ids].max(1) >= 0.35
-    invalid = ((parallax < 1e-5) | flat) & ~has_z
-    if (weak & has_z).any():
-        w = g.depth[ids] * (weak & has_z)[:, None]
-        A = g.axis[ids]
-        z = g.z[ids] + 0.13 + (o * A).sum(-1)
-        H += (A.transpose(0, 2, 1) * w[:, None]) @ A
-        b += (A * (w * z)[..., None]).sum(1)
-    H[invalid] = np.eye(3)
-    p = np.linalg.solve(H, b[..., None])[..., 0]
+    """Check each fitted center against every participating view."""
+    p = g.centers(ids)
     ev = g.evidence(p[:, None], ids)
     # Dispersion is strongest evidence of a splice in a crowded ray bundle.
     geom = ev / (0.28 + 0.72 * g.score[ids])
-    ok = (~invalid) & (geom.min(1) > 0.19) & (geom.mean(1) > 0.41)
+    ok = (geom.min(1) > 0.19) & (geom.mean(1) > 0.41)
     conf = (0.75 * ev.mean(1) + 0.25 * ev.min(1)) * (1 - 0.26 / ids.shape[1])
     conf[~ok] = 0.0
     return p, conf

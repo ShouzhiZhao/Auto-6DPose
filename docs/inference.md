@@ -96,7 +96,7 @@ Paths are relative to the observation JSON. See the [example generator](../examp
 ```
 
 - Use undistorted images and matching intrinsics. Optional `depth` is optical-axis Z registered to RGB. Multiply by `depth_scale` to obtain millimetres.
-- For calibrated observations, every subsequent view needs a 4×4 `view_to_ref` transform into the first camera, with translation in mm. For an unregistered scene, pass the JSON path directly to Standard. The `auto6d.load()` helper expects calibrated observations. Optional `instance` strings identify the same physical object across cameras. Otherwise the engine attempts association.
+- For calibrated observations, every subsequent view needs a 4×4 `view_to_ref` transform into the first camera, with translation in mm. For an unregistered scene, pass the JSON path directly to Standard. The `auto6d.load()` helper expects calibrated observations. Optional `instance` strings identify the same physical object across cameras. Otherwise the engine matches masks with the same candidate CAD ID. It filters depth outliers, backprojects valid mask pixels and shifts the observed surface toward the object center along the viewing ray, adding 13% of the CAD diameter to optical Z. It combines centers in the reference frame using depth confidence and checks reprojection in each view. A single reliable view can anchor the group. Conflicting centers are rejected. If no depth estimate is reliable, the engine triangulates the viewing rays.
 - Each pose maps CAD points to the first camera via `X_ref = R @ X_cad + t`. Reshape the nine row-major values into a 3×3 rotation. Both points and translation use mm. Scores rank hypotheses and are uncalibrated. Several hypotheses may describe one instance.
 
 ## Batch inference

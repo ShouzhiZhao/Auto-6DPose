@@ -6,9 +6,8 @@ check the rendered CAD and handle symmetry. No reference mask is required.
 
 The same geometric gates apply to each CAD independently. Normalized mask
 span must be in (0.055, 1.43) and reprojection miss below 0.265 diameters.
-The depth prior is a fallback for ill-conditioned rays and a soft constraint
-otherwise. Occlusion can shift the observed centroid, and a narrow baseline
-alone cannot discriminate repeated objects on the same epipolar line.
+Reliable depth provides backprojected 3D centers. Triangulation is used only
+when the entire candidate group lacks usable depth.
 """
 
 from __future__ import annotations
@@ -46,12 +45,40 @@ class _Mask:
     axis: np.ndarray
     rays: np.ndarray
     span: float
-    z: float
+    anchor: np.ndarray
     weight: float
     confidence: float
     rect: tuple[int, int, int, int]
     bitmap: np.ndarray
     area: int
+
+
+def _depth_anchor(depth, mask, area, offset, inv_K, T, diameter, span):
+    """Estimate a visible-object center in reference-frame CAD diameters."""
+    missing = np.zeros(3), 0.0
+    if depth is None:
+        return missing
+    y, x = np.nonzero((mask != 0) & np.isfinite(depth) & (depth > 20) & (depth < 65535))
+    if len(x) < 8:
+        return missing
+    z = depth[y, x].astype(np.float64) / diameter
+    median = np.median(z)
+    if not 0.055 < span * median < 1.43:
+        return missing
+    deviation = np.abs(z - median)
+    mad = np.median(deviation)
+    keep = deviation <= np.clip(3 * mad, 0.05, 0.5)
+    count = keep.sum()
+    weight = min(1.0, count / (0.25 * area)) / (1.0 + (mad / 0.24) ** 2)
+    if count < 8 or weight < 0.35:
+        return missing
+
+    pixels = np.column_stack((x[keep] + offset[0], y[keep] + offset[1], np.ones(count)))
+    points = (pixels @ inv_K.T) * z[keep, None]
+    surface = points.mean(axis=0)
+    # Retain the front-surface correction along the viewing direction.
+    center = surface * (1.0 + 0.13 / surface[2])
+    return T[:3, :3] @ center + T[:3, 3] / diameter, weight
 
 
 def _describe(
@@ -85,21 +112,23 @@ def _describe(
     span = float(pdist(hull @ inv_K[:2, :2].T).max()) if len(hull) > 1 else 0.0
     span += np.linalg.norm(inv_K[:2, :2], ord="fro") / np.sqrt(2)
 
-    z = weight = 0.0
-    if view.depth is not None:
-        observed = view.depth[roi][mask != 0]
-        observed = observed[(observed > 20) & np.isfinite(observed)]
-        if len(observed) >= max(8, 0.01 * area):
-            z = float(np.median(observed)) / diameter
-            mad = np.median(np.abs(observed / diameter - z))
-            weight = min(1.0, len(observed) / (0.25 * area)) / (1.0 + (mad / 0.24) ** 2)
+    anchor, weight = _depth_anchor(
+        None if view.depth is None else view.depth[roi],
+        mask,
+        area,
+        (left, top),
+        inv_K,
+        T,
+        diameter,
+        span,
+    )
     return _Mask(
         key,
         T[:3, 3] / diameter,
         T[:3, 2],
         rays,
         span,
-        z,
+        anchor,
         weight,
         float(np.clip(det.score, 0.0, 1.0)),
         (left, top, left + w, top + h),
@@ -135,8 +164,8 @@ class _Geometry:
         self.axis = np.stack([m.axis for m in masks])
         self.ray = np.stack([m.rays[mode] for m in masks])
         self.span = np.array([m.span for m in masks])
-        self.z = np.array([m.z for m in masks])
-        self.depth = np.array([m.weight for m in masks])
+        self.anchor = np.stack([m.anchor for m in masks])
+        self.weight = np.array([m.weight for m in masks])
         self.score = np.array([m.confidence for m in masks])
         self.projector = np.eye(3) - self.ray[:, :, None] * self.ray[:, None, :]
 
@@ -149,9 +178,7 @@ class _Geometry:
         gap = np.linalg.norm(delta - along[..., None] * ray, axis=-1)
         z = (delta * self.axis[ids]).sum(-1)
         span = self.span[ids] * z
-        # A range pixel observes the front surface. Do not force the center
-        # onto that surface or trust isolated background measurements.
-        dz = z - self.z[ids]
+        distance = np.linalg.norm(p - self.anchor[ids], axis=-1)
         valid = (
             (p[..., 2] > 0)
             & (along > 0)
@@ -159,7 +186,7 @@ class _Geometry:
             & (gap < 0.265)
             & (span > 0.055)
             & (span < 1.43)
-            & ((self.depth[ids] < 0.6) | ((dz > -0.62) & (dz < 0.79)))
+            & ((self.weight[ids] == 0) | (distance < 0.35))
         )
         shape_error = np.log(np.maximum(span, 0.01) / 0.84)
         cost = (gap / 0.17) ** 2 + 0.28 * shape_error**2
@@ -168,30 +195,36 @@ class _Geometry:
         # aliases from aligning adjacent repeats at a spurious distance.
         perspective = np.maximum(1.0, along / np.maximum(z, 1.0e-6))
         cost += (np.maximum(0.0, span / perspective - 1.06) / 0.28) ** 2
-        cost += self.depth[ids] * ((dz - 0.13) / 0.45) ** 2
+        cost += self.weight[ids] * (distance / 0.20) ** 2
         return np.where(valid, (0.28 + 0.72 * self.score[ids]) / (1 + cost), 0.0)
+
+    def centers(self, ids):
+        """Fit a batch of tracks, using rays only for tracks without depth."""
+        weights = self.weight[ids]
+        total = weights.sum(axis=1)
+        measured = total > 0
+        centers = np.zeros((len(ids), 3))
+        if measured.any():
+            anchors = self.anchor[ids[measured]]
+            centers[measured] = (anchors * weights[measured, :, None]).sum(1) / total[measured, None]
+        if measured.all():
+            return centers
+
+        # A zero center fails the positive-depth gate in evidence().
+        fallback = ids[~measured]
+        origins = self.origin[fallback]
+        projectors = self.projector[fallback]
+        H = projectors.sum(1)
+        baseline = np.linalg.norm(origins - origins[:, :1], axis=-1).max(1)
+        valid = (baseline >= 1e-5) & (np.linalg.eigvalsh(H)[:, 0] / ids.shape[1] >= 1e-5)
+        if valid.any():
+            rhs = (projectors[valid] @ origins[valid, ..., None]).sum(1)
+            centers[np.flatnonzero(~measured)[valid]] = np.linalg.solve(H[valid], rhs)[..., 0]
+        return centers
 
     def fit(self, indices):
         ids = np.asarray(indices)
-        origins = self.origin[ids]
-        P = self.projector[ids]
-        H = P.sum(axis=0)
-        b = (P @ origins[..., None]).sum(axis=0)[:, 0]
-        parallax = np.linalg.eigvalsh(H)[0] / len(ids)
-        if np.max(np.linalg.norm(origins - origins[0], axis=1)) < 1e-5:
-            parallax = 0.0
-        has_range = self.depth[ids].max() >= 0.35
-        if parallax < 1e-5 and not has_range:
-            return None
-        if parallax < 2.5e-4 and has_range:
-            # Only range measurements can resolve translation along parallel
-            # rays. Regularize optical Z, not Euclidean range.
-            w = self.depth[ids]
-            A = self.axis[ids]
-            z = self.z[ids] + 0.13 + (A * origins).sum(1)
-            H += (A.T * w) @ A
-            b += A.T @ (w * z)
-        p = np.linalg.solve(H, b)
+        p = self.centers(ids[None, :])[0]
         if not np.isfinite(p).all() or p[2] <= 0:
             return None
         q = self.evidence(p, ids)
@@ -199,35 +232,36 @@ class _Geometry:
             return None
         return p, float((0.75 * q.mean() + 0.25 * q.min()) * (1.0 - 0.26 / len(ids)))
 
-    def seeds(self, left, right):
-        # Closest points of two positive camera rays. For nearly parallel rays
-        # the depth-supported point replaces triangulation, never an epsilon
-        # denominator or an invented stereo baseline.
+    def pair_centers(self, left, right):
         a, b = left[:, None], right[None, :]
-        u, v = self.ray[a], self.ray[b]
-        diff = self.origin[b] - self.origin[a]
-        cosine = (u * v).sum(-1)
-        det = np.maximum(0.0, 1.0 - cosine**2)
-        has_range = np.maximum(self.depth[a], self.depth[b]) >= 0.35
-        weak = (
-            (det < 4e-5)
-            | (np.linalg.norm(diff, axis=-1) < 1e-5)
-            | (has_range & (det < 1e-3))
-        )
-        ta = ((diff * u).sum(-1) - cosine * (diff * v).sum(-1)) / np.where(
-            weak, 1.0, det
-        )
-        tb = cosine * ta - (diff * v).sum(-1)
-        p = (
-            self.origin[a] + ta[..., None] * u + self.origin[b] + tb[..., None] * v
-        ) / 2
-        if weak.any():
-            ids = np.where(self.depth[a] > self.depth[b], a, b)
-            scale = (self.z[ids] + 0.13) / (self.ray[ids] * self.axis[ids]).sum(-1)
-            anchor = self.origin[ids] + scale[..., None] * self.ray[ids]
-            p = np.where(weak[..., None], anchor, p)
+        wa, wb = self.weight[a], self.weight[b]
+        total = wa + wb
+        p = wa[..., None] * self.anchor[a] + wb[..., None] * self.anchor[b]
+        p /= np.where(total > 0, total, 1.0)[..., None]
+
+        # Restrict closest-ray calculations to pairs lacking both anchors.
+        i, j = np.nonzero(total == 0)
+        if len(i):
+            lhs, rhs = left[i], right[j]
+            u, v = self.ray[lhs], self.ray[rhs]
+            diff = self.origin[rhs] - self.origin[lhs]
+            cosine = (u * v).sum(-1)
+            det = 1.0 - cosine**2
+            weak = (det < 4e-5) | (np.linalg.norm(diff, axis=-1) < 1e-5)
+            ta = ((diff * u).sum(-1) - cosine * (diff * v).sum(-1)) / np.where(
+                weak, 1.0, det
+            )
+            tb = cosine * ta - (diff * v).sum(-1)
+            p[i, j] = (
+                self.origin[lhs] + ta[:, None] * u + self.origin[rhs] + tb[:, None] * v
+            ) / 2
+            p[i[weak], j[weak]] = 0
+        return p
+
+    def seeds(self, left, right):
+        a, b = left[:, None], right[None, :]
+        p = self.pair_centers(left, right)
         score = np.sqrt(self.evidence(p, a) * self.evidence(p, b))
-        score[weak & ~has_range] = 0.0
         # Reserve alternatives per observation on *both* cameras before global
         # selection. A high-score repeated part must not displace a rarer site.
         selected = np.zeros_like(score, dtype=bool)
@@ -301,7 +335,8 @@ def _automatic(oid, masks, diameter):
         q = candidates[ids][1]
         # A third camera can disambiguate stereo. Do not keep increasing
         # this bonus if a repeated pattern attracts yet more spurious links.
-        return (ids in assigned, q * (1.11 if len(ids) > 2 else 1.0))
+        has_depth = any(unique[i].weight > 0 for i in ids)
+        return (ids in assigned, has_depth, q * (1.11 if len(ids) > 2 else 1.0))
 
     main, alternative = [], []
     used = {}

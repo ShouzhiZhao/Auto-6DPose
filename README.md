@@ -37,6 +37,8 @@ https://github.com/user-attachments/assets/043f0352-6d95-4cc5-b190-5e91c100e382
 | Calibrated cameras | Produces independent estimates and verifies joint proposals with fixed extrinsics. | Associates masks across 2–8 cameras and returns poses in camera 0. |
 | Static scene without extrinsics | Estimates camera motion from shared objects and keeps unregistered views in separate coordinate frames. | Requires supplied camera transforms for multiple views. |
 
+For calibrated cameras, [mask association](auto6d/association.py) uses registered depth to estimate 3D object centers in the reference camera. It triangulates mask rays only when no view in a candidate group has reliable depth.
+
 Both modes require **upstream masks and candidate CAD IDs**. Automatic registration needs multiple consistent landmarks. A single isolated object is insufficient.
 
 <img src="assets/showcase.jpg" width="100%" alt="Auto-6DPose predictions on ten BOP datasets">
